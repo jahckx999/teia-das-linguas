@@ -4413,5 +4413,123 @@
         ]
       }
     ]
+  },
+  {
+    "id": "condicionais-inversao-had-i-known-were-it-not-for",
+    "nivel": "C2",
+    "titulo": "Condicionais sem \"if\": had I known, should you need, were it not for e but for",
+    "resumo": "No inglês formal e literário, a condição muitas vezes aparece sem \"if\": o auxiliar vai para o início da frase. Veja como formar as três inversões condicionais, quando usá-las e as alternativas sofisticadas a \"if\", como \"but for\", \"supposing\" e \"on condition that\".",
+    "data": "2026-11-29",
+    "blocos": [
+      {
+        "titulo": "A ideia: o auxiliar troca de lugar com o sujeito",
+        "paragrafos": [
+          "Em vez de \"If I had known\", o inglês formal pode dizer \"Had I known\". O \"if\" desaparece e o auxiliar passa para antes do sujeito, como numa pergunta, mas a frase continua sendo afirmativa e condicional.",
+          "Só três auxiliares fazem isso: \"had\" (condicional do passado), \"should\" (possibilidade remota no futuro) e \"were\" (situação hipotética). Com outros verbos, a inversão não funciona: não se diz \"Knew I the answer\"."
+        ],
+        "exemplos": [
+          [
+            "Had I known about the strike, I would have taken a taxi.",
+            "Se eu soubesse da greve, teria pegado um táxi."
+          ],
+          [
+            "Should you need any help, please call reception.",
+            "Caso precise de ajuda, ligue para a recepção."
+          ],
+          [
+            "Were I in your position, I would accept the offer.",
+            "Se eu estivesse no seu lugar, aceitaria a proposta."
+          ]
+        ]
+      },
+      {
+        "titulo": "Had + sujeito + particípio: arrependimentos e hipóteses no passado",
+        "paragrafos": [
+          "\"Had I/you/they + particípio\" substitui \"If + past perfect\". É muito comum em textos jornalísticos, relatórios e discursos para falar do que poderia ter acontecido.",
+          "Na negativa, o \"not\" vem depois do sujeito e nunca se contrai: \"Had they not intervened\", e não \"Hadn't they intervened\"."
+        ],
+        "exemplos": [
+          [
+            "Had the doctors acted sooner, he might have survived.",
+            "Se os médicos tivessem agido antes, ele talvez tivesse sobrevivido."
+          ],
+          [
+            "Had she not missed the train, she would never have met him.",
+            "Se ela não tivesse perdido o trem, nunca o teria conhecido."
+          ],
+          [
+            "Had we invested in 2015, we would be rich by now.",
+            "Se tivéssemos investido em 2015, já estaríamos ricos."
+          ]
+        ]
+      },
+      {
+        "titulo": "Should e were: o futuro improvável e o irreal",
+        "paragrafos": [
+          "\"Should + sujeito + verbo\" indica algo possível, mas pouco provável. Aparece muito em avisos, contratos e e-mails corporativos, com o sentido de \"caso\": \"Should you have any questions…\".",
+          "\"Were + sujeito + to + verbo\" apresenta uma hipótese no presente ou no futuro, e \"Were it not for\" significa \"se não fosse por\". Note que \"were\" é usado para todas as pessoas, inclusive \"I\" e \"he\"."
+        ],
+        "exemplos": [
+          [
+            "Should the flight be delayed, passengers will be informed by text message.",
+            "Caso o voo atrase, os passageiros serão avisados por mensagem."
+          ],
+          [
+            "Were the company to close, two thousand people would lose their jobs.",
+            "Se a empresa fechasse, duas mil pessoas perderiam o emprego."
+          ],
+          [
+            "Were it not for her support, I would have given up.",
+            "Se não fosse pelo apoio dela, eu teria desistido."
+          ]
+        ]
+      },
+      {
+        "titulo": "But for, otherwise e outras alternativas a \"if\"",
+        "paragrafos": [
+          "\"But for\" + substantivo equivale a \"Were it not for\" ou \"Had it not been for\", de forma mais compacta: \"But for the rain, we would have won\". \"Otherwise\" introduz a consequência caso a condição não se cumpra.",
+          "Para condições específicas, o inglês formal usa \"provided (that)\", \"on condition that\", \"supposing\" e \"in the event of\" (este último seguido de substantivo). Escolher a conjunção certa muda o tom: \"provided that\" impõe uma exigência; \"supposing\" convida a imaginar."
+        ],
+        "exemplos": [
+          [
+            "But for your help, we would never have finished in time.",
+            "Não fosse a sua ajuda, nunca teríamos terminado a tempo."
+          ],
+          [
+            "Leave now; otherwise, you'll miss the last bus.",
+            "Saia agora; caso contrário, você vai perder o último ônibus."
+          ],
+          [
+            "You can borrow the car on condition that you return it by ten.",
+            "Você pode pegar o carro emprestado com a condição de devolvê-lo até as dez."
+          ],
+          [
+            "In the event of fire, do not use the lifts.",
+            "Em caso de incêndio, não use os elevadores."
+          ]
+        ]
+      },
+      {
+        "titulo": "Quando usar (e quando evitar)",
+        "paragrafos": [
+          "A inversão condicional soa elegante e formal. Use-a em redações, cartas formais, apresentações e textos acadêmicos, ou para dar um tom literário. Na conversa do dia a dia, \"if\" continua sendo o mais natural e pode parecer exagero trocar.",
+          "Um erro frequente de brasileiros é misturar as duas estruturas: \"If had I known\". Escolha uma: ou \"If I had known\", ou \"Had I known\". Outro cuidado é manter a segunda parte da frase com \"would\", \"could\" ou \"might\", como em qualquer condicional."
+        ],
+        "exemplos": [
+          [
+            "Had I realised it was your birthday, I would have bought you a present.",
+            "Se eu tivesse percebido que era seu aniversário, teria te comprado um presente."
+          ],
+          [
+            "Should you wish to cancel, simply reply to this email.",
+            "Caso deseje cancelar, basta responder a este e-mail."
+          ],
+          [
+            "Were he to apologise, I might consider forgiving him.",
+            "Se ele pedisse desculpas, eu talvez pensasse em perdoá-lo."
+          ]
+        ]
+      }
+    ]
   }
 ]
