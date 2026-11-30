@@ -4531,5 +4531,143 @@
         ]
       }
     ]
+  },
+  {
+    "id": "have-has-familia-posses-idade",
+    "nivel": "A1",
+    "titulo": "Have e has: família, coisas que você tem e o erro do \"I have 20 years\"",
+    "resumo": "Aprenda a usar have e has para falar da família, das suas coisas e de características físicas, a fazer perguntas com do e does, e a dizer a idade do jeito certo, com o verbo to be.",
+    "data": "2026-11-30",
+    "blocos": [
+      {
+        "titulo": "Have ou has? Depende do sujeito",
+        "paragrafos": [
+          "O verbo \"have\" significa ter. Ele tem duas formas no presente: \"have\" para I, you, we e they, e \"has\" para he, she e it.",
+          "É a mesma regra do -s da terceira pessoa que você já viu no present simple: \"have\" vira \"has\" só com ele, ela e coisa (it)."
+        ],
+        "exemplos": [
+          [
+            "I have two brothers.",
+            "Eu tenho dois irmãos."
+          ],
+          [
+            "You have a beautiful smile.",
+            "Você tem um sorriso bonito."
+          ],
+          [
+            "She has a new phone.",
+            "Ela tem um celular novo."
+          ],
+          [
+            "Our house has three bedrooms.",
+            "Nossa casa tem três quartos."
+          ],
+          [
+            "They have a dog and two cats.",
+            "Eles têm um cachorro e dois gatos."
+          ]
+        ]
+      },
+      {
+        "titulo": "Família, coisas e aparência",
+        "paragrafos": [
+          "Use \"have\" para falar da família (\"I have a sister\"), das coisas que você possui (\"He has a car\") e de características físicas (\"She has long hair\", \"I have brown eyes\").",
+          "Com cabelo e olhos, o adjetivo vem antes do substantivo: \"long hair\", \"blue eyes\". Repare que \"hair\" não vai para o plural quando é o cabelo da cabeça."
+        ],
+        "exemplos": [
+          [
+            "I have one son and one daughter.",
+            "Eu tenho um filho e uma filha."
+          ],
+          [
+            "My father has a small shop.",
+            "Meu pai tem uma lojinha."
+          ],
+          [
+            "She has curly hair and green eyes.",
+            "Ela tem cabelo cacheado e olhos verdes."
+          ],
+          [
+            "We have a lot of friends in Recife.",
+            "Nós temos muitos amigos em Recife."
+          ]
+        ]
+      },
+      {
+        "titulo": "Negativa e pergunta: chame o do e o does",
+        "paragrafos": [
+          "Para negar, use \"don't have\" (I, you, we, they) e \"doesn't have\" (he, she, it). Depois de \"doesn't\", o verbo volta para \"have\": nunca diga \"she doesn't has\".",
+          "Para perguntar, comece com \"Do\" ou \"Does\": \"Do you have a pen?\", \"Does he have a car?\". A resposta curta repete o auxiliar: \"Yes, I do\" ou \"No, he doesn't\"."
+        ],
+        "exemplos": [
+          [
+            "I don't have a car.",
+            "Eu não tenho carro."
+          ],
+          [
+            "He doesn't have any brothers.",
+            "Ele não tem irmãos."
+          ],
+          [
+            "Do you have a pen?",
+            "Você tem uma caneta?"
+          ],
+          [
+            "Yes, I do. Here you are.",
+            "Tenho, sim. Aqui está."
+          ],
+          [
+            "Does she have children? No, she doesn't.",
+            "Ela tem filhos? Não, não tem."
+          ]
+        ]
+      },
+      {
+        "titulo": "Idade não se \"tem\": use to be",
+        "paragrafos": [
+          "Em português, a gente tem 20 anos. Em inglês, a gente \"é\" 20 anos: a idade usa o verbo to be. Diga \"I am 20\" ou \"I'm 20 years old\", nunca \"I have 20 years\".",
+          "Para perguntar a idade: \"How old are you?\". Para outra pessoa: \"How old is your sister?\". Fome, sede, frio e medo também usam to be: \"I'm hungry\", \"I'm cold\", \"I'm afraid\"."
+        ],
+        "exemplos": [
+          [
+            "How old are you? I'm 34.",
+            "Quantos anos você tem? Tenho 34."
+          ],
+          [
+            "My grandmother is 80 years old.",
+            "Minha avó tem 80 anos."
+          ],
+          [
+            "I'm hungry. Let's eat!",
+            "Estou com fome. Vamos comer!"
+          ],
+          [
+            "Are you cold? Here, take my jacket.",
+            "Você está com frio? Toma, pega minha jaqueta."
+          ]
+        ]
+      },
+      {
+        "titulo": "Pratique: apresente sua família",
+        "paragrafos": [
+          "Escreva quatro frases sobre você usando o que aprendeu: quantos irmãos você tem, algo que você possui, como é seu cabelo e quantos anos você tem.",
+          "Depois, faça duas perguntas para um amigo com \"Do you have...?\" e \"How old...?\". Leia em voz alta, com o h aspirado (como um \"rr\" suave): \"has\" soa algo como \"rréz\", e \"have\" como \"rrév\"."
+        ],
+        "exemplos": [
+          [
+            "I have one sister. She has short black hair.",
+            "Eu tenho uma irmã. Ela tem cabelo preto e curto."
+          ],
+          [
+            "I don't have a car, but I have a bike.",
+            "Eu não tenho carro, mas tenho uma bicicleta."
+          ],
+          [
+            "I'm 28 years old. How old are you?",
+            "Tenho 28 anos. E você, quantos anos tem?"
+          ]
+        ]
+      }
+    ]
   }
 ]
