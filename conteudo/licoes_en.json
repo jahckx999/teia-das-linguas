@@ -4669,5 +4669,159 @@
         ]
       }
     ]
+  },
+  {
+    "id": "some-any-much-many-quantidades",
+    "nivel": "A2",
+    "titulo": "Some, any, much, many e a lot of: falando de quantidades",
+    "resumo": "Aprenda a diferença entre coisas contáveis e incontáveis e a usar some, any, much, many, a lot of, a few e a little para falar de quantidades no supermercado, na cozinha e no dia a dia.",
+    "data": "2026-12-01",
+    "blocos": [
+      {
+        "titulo": "Contável ou incontável? A pergunta que decide tudo",
+        "paragrafos": [
+          "Em inglês, os substantivos se dividem em dois grupos. Os contáveis têm singular e plural e podem ser contados um a um: an apple, two apples, three books. Os incontáveis não vão para o plural e não levam \"a/an\": water, money, rice, information.",
+          "A pegadinha para brasileiros é que algumas palavras contáveis em português são incontáveis em inglês: \"information\", \"advice\" (conselho), \"furniture\" (móveis), \"news\" (notícias) e \"homework\" (lição de casa). Nunca diga \"an information\" ou \"two advices\": use \"some information\", \"a piece of advice\"."
+        ],
+        "exemplos": [
+          [
+            "I need to buy some eggs and some milk.",
+            "Preciso comprar uns ovos e leite."
+          ],
+          [
+            "Can you give me some information about the course?",
+            "Você pode me dar informações sobre o curso?"
+          ],
+          [
+            "She gave me a great piece of advice.",
+            "Ela me deu um ótimo conselho."
+          ],
+          [
+            "We bought new furniture for the living room.",
+            "Compramos móveis novos para a sala."
+          ],
+          [
+            "The news is good!",
+            "A notícia é boa!"
+          ]
+        ]
+      },
+      {
+        "titulo": "Some e any: afirmativas, negativas e perguntas",
+        "paragrafos": [
+          "\"Some\" e \"any\" indicam uma quantidade indefinida, como o nosso \"algum\", \"alguns\" ou simplesmente nenhuma palavra. Servem tanto para contáveis no plural quanto para incontáveis.",
+          "A regra geral: \"some\" nas frases afirmativas e \"any\" nas negativas e nas perguntas. Mas, quando você oferece ou pede algo, use \"some\" na pergunta, porque espera um sim: \"Would you like some coffee?\", \"Can I have some water?\"."
+        ],
+        "exemplos": [
+          [
+            "There are some cookies in the jar.",
+            "Tem uns biscoitos no pote."
+          ],
+          [
+            "We don't have any bread left.",
+            "Não sobrou pão nenhum."
+          ],
+          [
+            "Do you have any questions?",
+            "Vocês têm alguma pergunta?"
+          ],
+          [
+            "Would you like some tea?",
+            "Você aceita um chá?"
+          ],
+          [
+            "I didn't buy any vegetables today.",
+            "Não comprei nenhuma verdura hoje."
+          ]
+        ]
+      },
+      {
+        "titulo": "Much, many e a lot of: muito, muitos",
+        "paragrafos": [
+          "Para dizer \"muito\" ou \"muitos\", o inglês usa palavras diferentes: \"many\" com contáveis no plural (many friends, many cars) e \"much\" com incontáveis (much time, much money).",
+          "Na fala do dia a dia, \"much\" e \"many\" aparecem principalmente em negativas e perguntas. Nas afirmativas, o mais natural é \"a lot of\" (ou \"lots of\"), que serve para os dois tipos: \"I have a lot of friends\", \"She drinks a lot of water\". Para perguntar quantidade, use \"How many...?\" e \"How much...?\"."
+        ],
+        "exemplos": [
+          [
+            "How many brothers and sisters do you have?",
+            "Quantos irmãos você tem?"
+          ],
+          [
+            "How much does this jacket cost?",
+            "Quanto custa esta jaqueta?"
+          ],
+          [
+            "I don't have much time today.",
+            "Não tenho muito tempo hoje."
+          ],
+          [
+            "There weren't many people at the party.",
+            "Não tinha muita gente na festa."
+          ],
+          [
+            "He spends a lot of money on clothes.",
+            "Ele gasta muito dinheiro com roupas."
+          ]
+        ]
+      },
+      {
+        "titulo": "A few e a little: um pouco, alguns",
+        "paragrafos": [
+          "Para quantidades pequenas, use \"a few\" com contáveis (a few minutes, a few friends) e \"a little\" com incontáveis (a little sugar, a little patience).",
+          "Cuidado com o \"a\": \"a few\" e \"a little\" têm sentido positivo (alguns, um pouco, o suficiente). Sem o \"a\", \"few\" e \"little\" soam negativos, com a ideia de \"quase nenhum\": \"Few people came\" (pouquíssima gente veio)."
+        ],
+        "exemplos": [
+          [
+            "I'll be ready in a few minutes.",
+            "Fico pronto em alguns minutos."
+          ],
+          [
+            "Could you add a little salt?",
+            "Você pode pôr um pouco de sal?"
+          ],
+          [
+            "I have a few friends in London.",
+            "Tenho alguns amigos em Londres."
+          ],
+          [
+            "We need a little more time.",
+            "Precisamos de um pouco mais de tempo."
+          ],
+          [
+            "Very few students failed the test.",
+            "Pouquíssimos alunos foram reprovados na prova."
+          ]
+        ]
+      },
+      {
+        "titulo": "Na prática: uma lista de compras",
+        "paragrafos": [
+          "Veja como tudo se junta numa conversa real no supermercado. Repare que \"some\" e \"a lot of\" aparecem nas afirmativas, \"any\" e \"much/many\" nas perguntas e negativas, e \"a few\" e \"a little\" para pequenas quantidades.",
+          "Dica para fixar: antes de escolher a palavra, pergunte-se \"dá para contar?\". Se der, pense em many e a few; se não der, em much e a little. Some, any e a lot of servem para os dois."
+        ],
+        "exemplos": [
+          [
+            "Do we need any rice?",
+            "Precisamos de arroz?"
+          ],
+          [
+            "No, we have a lot of rice, but we don't have any beans.",
+            "Não, temos bastante arroz, mas não temos feijão."
+          ],
+          [
+            "How many tomatoes should I get?",
+            "Quantos tomates eu pego?"
+          ],
+          [
+            "Just a few. And get a little cheese for the pasta.",
+            "Só alguns. E pega um pouco de queijo para o macarrão."
+          ],
+          [
+            "We haven't got much money left, so let's not buy too many snacks.",
+            "Não sobrou muito dinheiro, então não vamos comprar salgadinhos demais."
+          ]
+        ]
+      }
+    ]
   }
 ]
