@@ -4965,5 +4965,131 @@
         ]
       }
     ]
+  },
+  {
+    "id": "verbos-de-relato-suggest-deny-admit-insist",
+    "nivel": "B2",
+    "titulo": "Verbos de relato: suggest, admit, deny, insist e os padrões que vêm depois",
+    "resumo": "Em vez de repetir \"he said\", use verbos que mostram a intenção de quem falou — e aprenda qual estrutura cada um exige: -ing, to + infinitivo, objeto + to ou that.",
+    "data": "2026-12-03",
+    "blocos": [
+      {
+        "titulo": "Por que trocar o \"said\"",
+        "paragrafos": [
+          "No B1 você aprendeu a transformar falas com said e told. No B2, o passo seguinte é escolher um verbo que já resuma a intenção: alguém sugeriu, admitiu, negou, insistiu, recusou, avisou. O texto fica mais curto, mais preciso e mais natural.",
+          "O desafio para brasileiros é que cada verbo pede um padrão próprio. Em português dizemos \"ele sugeriu de irmos\" ou \"ele negou ter feito\" sem pensar; em inglês, usar o padrão errado (\"he suggested to go\") é um dos erros mais marcantes do nível intermediário."
+        ],
+        "exemplos": [
+          [
+            "\"Let's take a taxi,\" she said. → She suggested taking a taxi.",
+            "\"Vamos de táxi\", ela disse. → Ela sugeriu pegarmos um táxi."
+          ],
+          [
+            "\"I didn't break it,\" he said. → He denied breaking it.",
+            "\"Não fui eu que quebrei\", ele disse. → Ele negou ter quebrado."
+          ]
+        ]
+      },
+      {
+        "titulo": "Verbo + -ing: suggest, admit, deny, recommend",
+        "paragrafos": [
+          "Suggest, admit, deny e recommend aceitam o verbo seguinte na forma -ing. Para deixar claro que a ação já aconteceu, admit e deny também aceitam having + particípio, mas o -ing simples já basta na maioria dos casos.",
+          "Atenção: suggest nunca vem com to + infinitivo nem com objeto + to. Se quiser dizer quem deve fazer a ação, use that: \"She suggested that we leave early\" (sem \"to\" e, no inglês formal, com o verbo na forma base)."
+        ],
+        "exemplos": [
+          [
+            "He admitted copying the report.",
+            "Ele admitiu ter copiado o relatório."
+          ],
+          [
+            "The manager denied having received the email.",
+            "O gerente negou ter recebido o e-mail."
+          ],
+          [
+            "I'd recommend booking a table in advance.",
+            "Eu recomendaria reservar uma mesa com antecedência."
+          ],
+          [
+            "She suggested that we leave before the rain.",
+            "Ela sugeriu que saíssemos antes da chuva."
+          ]
+        ]
+      },
+      {
+        "titulo": "Verbo + to + infinitivo: agree, refuse, offer, promise, threaten",
+        "paragrafos": [
+          "Agree, refuse, offer, promise e threaten descrevem compromissos ou recusas do próprio falante, e por isso vão direto para to + infinitivo, sem objeto no meio.",
+          "Compare com o português: \"ele se ofereceu para ajudar\" vira \"he offered to help\" — nada de \"offered himself\" nem \"offered for helping\"."
+        ],
+        "exemplos": [
+          [
+            "They refused to sign the contract.",
+            "Eles se recusaram a assinar o contrato."
+          ],
+          [
+            "My neighbour offered to water the plants.",
+            "Meu vizinho se ofereceu para regar as plantas."
+          ],
+          [
+            "The company threatened to cancel the deal.",
+            "A empresa ameaçou cancelar o acordo."
+          ],
+          [
+            "She promised to call me back.",
+            "Ela prometeu me ligar de volta."
+          ]
+        ]
+      },
+      {
+        "titulo": "Verbo + objeto + to: advise, warn, remind, encourage, persuade",
+        "paragrafos": [
+          "Quando o verbo se dirige a outra pessoa — aconselhar, avisar, lembrar, incentivar, convencer —, a pessoa vem logo depois do verbo e em seguida to + infinitivo. Para a forma negativa, coloque not antes do to.",
+          "Warn também aceita \"warn someone against + -ing\", um pouco mais formal: \"They warned us against swimming there.\""
+        ],
+        "exemplos": [
+          [
+            "The doctor advised him to rest for a week.",
+            "O médico o aconselhou a descansar por uma semana."
+          ],
+          [
+            "She reminded me to lock the door.",
+            "Ela me lembrou de trancar a porta."
+          ],
+          [
+            "They warned us not to swim after dark.",
+            "Eles nos avisaram para não nadar depois de escurecer."
+          ],
+          [
+            "My teacher encouraged me to apply for the scholarship.",
+            "Minha professora me incentivou a me candidatar à bolsa."
+          ]
+        ]
+      },
+      {
+        "titulo": "Verbo + preposição + -ing: insist on, apologise for, accuse of, blame for",
+        "paragrafos": [
+          "Alguns verbos de relato carregam uma preposição fixa, e depois de preposição o verbo vai sempre para -ing. Memorize em bloco: insist on, apologise for, accuse someone of, blame someone for, congratulate someone on, thank someone for.",
+          "Um bom treino é pegar diálogos de séries e resumir cada fala com um verbo de relato. Em poucas semanas, o padrão certo começa a sair sozinho."
+        ],
+        "exemplos": [
+          [
+            "He insisted on paying for dinner.",
+            "Ele insistiu em pagar o jantar."
+          ],
+          [
+            "She apologised for interrupting the meeting.",
+            "Ela pediu desculpas por interromper a reunião."
+          ],
+          [
+            "They accused the coach of hiding the injury.",
+            "Eles acusaram o técnico de esconder a lesão."
+          ],
+          [
+            "We congratulated her on getting the promotion.",
+            "Nós a parabenizamos por conseguir a promoção."
+          ]
+        ]
+      }
+    ]
   }
 ]
