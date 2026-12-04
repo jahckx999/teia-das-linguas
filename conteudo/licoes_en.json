@@ -5091,5 +5091,147 @@
         ]
       }
     ]
+  },
+  {
+    "id": "probabilidade-tendencia-bound-to-likely-to-set-to",
+    "nivel": "C1",
+    "titulo": "Probabilidade e tendência: be bound to, be likely to, tend to, be set to e stand to",
+    "resumo": "Aprenda a falar do que provavelmente vai acontecer, do que costuma acontecer e do que já está programado com estruturas que soam naturais e precisas, muito além de \"maybe\" e \"will probably\".",
+    "data": "2026-12-04",
+    "blocos": [
+      {
+        "titulo": "Graus de certeza: bound to, sure to, likely to e unlikely to",
+        "paragrafos": [
+          "Em vez de encher a frase de \"maybe\" e \"probably\", o inglês avançado usa estruturas com \"be + adjetivo + to\" que mostram exatamente o grau de certeza. \"Be bound to\" e \"be sure to\" indicam quase certeza, muitas vezes baseada na experiência: \"It's bound to rain, it always does on holidays\".",
+          "\"Be likely to\" é provável; \"be unlikely to\" é improvável. São muito usados em notícias e relatórios e permitem graduar com advérbios: \"highly likely\", \"fairly unlikely\", \"more likely than not\". Note que o sujeito da frase é a pessoa ou a coisa, não um \"it\" vazio: \"Prices are likely to rise\" soa mais natural que \"It is likely that prices will rise\", embora as duas estejam corretas."
+        ],
+        "exemplos": [
+          [
+            "There's bound to be traffic at this time of day.",
+            "Com certeza vai ter trânsito a essa hora."
+          ],
+          [
+            "You're sure to love this place.",
+            "Você vai adorar este lugar, tenho certeza."
+          ],
+          [
+            "Interest rates are likely to fall next year.",
+            "É provável que os juros caiam no ano que vem."
+          ],
+          [
+            "He's highly unlikely to accept such a low offer.",
+            "É muito improvável que ele aceite uma oferta tão baixa."
+          ],
+          [
+            "Mistakes are bound to happen when you're tired.",
+            "Erros acontecem, é inevitável, quando você está cansado."
+          ]
+        ]
+      },
+      {
+        "titulo": "Tend to: falando de hábitos e padrões gerais",
+        "paragrafos": [
+          "\"Tend to\" descreve o que costuma acontecer, um padrão, sem afirmar que acontece sempre. É uma forma elegante de suavizar generalizações: \"Brazilians tend to be very welcoming\" soa mais cuidadoso do que \"Brazilians are very welcoming\".",
+          "Também serve para falar de si mesmo com modéstia ou autocrítica: \"I tend to overthink things\". A forma negativa natural é \"tend not to\" (\"I tend not to drink coffee after lunch\"), mais comum na escrita que \"don't tend to\", embora ambas existam. Lembre que o \"costumar\" do passado é outra estrutura: \"used to\"."
+        ],
+        "exemplos": [
+          [
+            "Prices tend to go up before Christmas.",
+            "Os preços costumam subir antes do Natal."
+          ],
+          [
+            "I tend to work better in the morning.",
+            "Eu costumo render mais de manhã."
+          ],
+          [
+            "People tend not to read the terms and conditions.",
+            "As pessoas geralmente não leem os termos e condições."
+          ],
+          [
+            "Small companies tend to be more flexible than big ones.",
+            "Empresas pequenas tendem a ser mais flexíveis do que as grandes."
+          ],
+          [
+            "She tends to exaggerate when she's nervous.",
+            "Ela tem a tendência de exagerar quando está nervosa."
+          ]
+        ]
+      },
+      {
+        "titulo": "Be set to, be due to e be about to: o que já está programado",
+        "paragrafos": [
+          "\"Be set to\" é típico do jornalismo e indica algo que está preparado para acontecer, quase garantido: \"The company is set to announce record profits\". Muitas manchetes cortam o verbo \"be\": \"Minister set to resign\".",
+          "\"Be due to\" indica algo previsto por horário ou calendário (\"The train is due to arrive at 9:40\") e \"be about to\" indica algo prestes a acontecer, no futuro imediato. Cuidado: \"due to\" seguido de substantivo significa \"devido a\" (\"due to the rain\"); seguido de verbo, significa \"previsto para\"."
+        ],
+        "exemplos": [
+          [
+            "The new law is set to come into force in January.",
+            "A nova lei deve entrar em vigor em janeiro."
+          ],
+          [
+            "Our flight is due to land at half past six.",
+            "Nosso voo está previsto para pousar às seis e meia."
+          ],
+          [
+            "The baby is due in March.",
+            "O bebê está previsto para março."
+          ],
+          [
+            "I was just about to call you!",
+            "Eu estava prestes a te ligar!"
+          ],
+          [
+            "The film is set to break box-office records.",
+            "O filme deve bater recordes de bilheteria."
+          ]
+        ]
+      },
+      {
+        "titulo": "Stand to gain, stand to lose: quem ganha e quem perde",
+        "paragrafos": [
+          "\"Stand to\" + gain/lose/benefit/make é uma estrutura sofisticada para dizer que alguém provavelmente vai ganhar ou perder algo com uma situação: \"Farmers stand to lose millions if the drought continues\". É muito usada em análises de economia e política.",
+          "Uma pergunta típica em debates é \"Who stands to benefit?\" (quem sai ganhando com isso?), usada para questionar interesses por trás de uma decisão. A estrutura soa formal e precisa; na fala comum, o equivalente seria \"could win/lose a lot\"."
+        ],
+        "exemplos": [
+          [
+            "Investors stand to make a fortune if the merger goes ahead.",
+            "Os investidores podem ganhar uma fortuna se a fusão for adiante."
+          ],
+          [
+            "Small towns stand to benefit most from the new railway.",
+            "As cidades pequenas são as que mais devem se beneficiar da nova ferrovia."
+          ],
+          [
+            "You have nothing to lose and everything to gain.",
+            "Você não tem nada a perder e tudo a ganhar."
+          ],
+          [
+            "Who really stands to gain from this decision?",
+            "Quem realmente sai ganhando com essa decisão?"
+          ]
+        ]
+      },
+      {
+        "titulo": "Juntando tudo: graduando a certeza num texto",
+        "paragrafos": [
+          "Em e-mails profissionais, relatórios e redações de exames como IELTS e Cambridge C1, alternar essas estruturas deixa o texto preciso e variado. Compare: \"Sales will maybe increase\" (fraco) com \"Sales are likely to increase, and the new product is set to launch in May, so the company stands to gain a significant market share\".",
+          "Uma regra prática: use \"bound to\" para quase certeza vinda da experiência, \"likely to\" para probabilidade objetiva, \"tend to\" para padrões, \"set to\" e \"due to\" para planos e calendários, e \"stand to\" para ganhos e perdas em jogo."
+        ],
+        "exemplos": [
+          [
+            "Demand tends to peak in summer, so prices are likely to rise in December.",
+            "A demanda costuma atingir o pico no verão, então os preços devem subir em dezembro."
+          ],
+          [
+            "The report is due to be published on Monday and is bound to cause controversy.",
+            "O relatório deve ser publicado na segunda e com certeza vai gerar polêmica."
+          ],
+          [
+            "Retailers stand to lose out if the strike goes ahead.",
+            "Os varejistas podem sair perdendo se a greve acontecer."
+          ]
+        ]
+      }
+    ]
   }
 ]
