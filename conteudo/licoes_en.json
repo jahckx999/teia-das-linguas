@@ -5233,5 +5233,132 @@
         ]
       }
     ]
+  },
+  {
+    "id": "concessivas-enfaticas-try-as-i-might-much-as",
+    "nivel": "C2",
+    "titulo": "Concessão enfática: try as I might, much as I admire, come what may",
+    "resumo": "Domine as estruturas concessivas de nível avançado que dão peso e elegância ao inglês: adjetivo/verbo + as + sujeito, much as, be that as it may, come what may e however much.",
+    "data": "2026-12-05",
+    "blocos": [
+      {
+        "titulo": "Adjetivo ou advérbio + as/though + sujeito + verbo",
+        "paragrafos": [
+          "No nível C2, a concessão (\"embora\", \"por mais que\") ganha estruturas com inversão de ordem. Em vez de \"Although the plan was ambitious\", o inglês culto e literário pode dizer \"Ambitious as the plan was, …\". O adjetivo vai para o começo, seguido de \"as\" (ou \"though\") e do sujeito com o verbo.",
+          "O efeito é de ênfase: o falante reconhece a qualidade com força e, em seguida, a contrapõe. Em português, a tradução mais natural costuma ser \"por mais que\" ou \"por mais… que\". Atenção: não se usa artigo antes do adjetivo (\"Strange as it may seem\", e não \"A strange as it may seem\"). No inglês americano também é comum a versão com dois \"as\": \"As strange as it may seem\", com o mesmo sentido."
+        ],
+        "exemplos": [
+          [
+            "Ambitious as the plan was, it lacked funding.",
+            "Por mais ambicioso que fosse, o plano não tinha financiamento."
+          ],
+          [
+            "Strange as it may seem, I actually enjoy winter.",
+            "Por mais estranho que pareça, eu gosto de inverno."
+          ],
+          [
+            "Tired though she was, she kept on writing.",
+            "Embora estivesse cansada, ela continuou escrevendo."
+          ],
+          [
+            "Carefully as he drove, he couldn't avoid the pothole.",
+            "Por mais cuidado que tivesse ao dirigir, ele não conseguiu evitar o buraco."
+          ]
+        ]
+      },
+      {
+        "titulo": "Verbo + as + sujeito + might/may: try as I might",
+        "paragrafos": [
+          "A mesma lógica funciona com verbos: o verbo principal abre a frase, seguido de \"as\", do sujeito e de um modal como \"might\", \"may\" ou \"would\". \"Try as I might\" equivale a \"por mais que eu tentasse\" e é uma das expressões mais usadas nesse padrão.",
+          "É comum com verbos de esforço ou tentativa: try, search, hard as we worked, look as I did. O sentido quase sempre é de esforço frustrado: a segunda oração mostra que, apesar de tudo, o resultado não veio."
+        ],
+        "exemplos": [
+          [
+            "Try as I might, I couldn't remember her name.",
+            "Por mais que eu tentasse, não conseguia lembrar o nome dela."
+          ],
+          [
+            "Search as they did, the keys were never found.",
+            "Por mais que procurassem, as chaves nunca foram encontradas."
+          ],
+          [
+            "Try as he would, he could not convince the board.",
+            "Por mais que tentasse, ele não conseguia convencer a diretoria."
+          ]
+        ]
+      },
+      {
+        "titulo": "Much as: quando o sentimento não muda a decisão",
+        "paragrafos": [
+          "\"Much as\" + sujeito + verbo de sentimento (like, love, admire, respect, hate, want) significa \"por mais que\" ou \"embora eu goste muito\". Ele prepara uma recusa ou uma crítica de forma diplomática: primeiro reconhece o sentimento, depois apresenta a realidade.",
+          "É muito útil em e-mails e discursos profissionais para suavizar uma resposta negativa sem perder a firmeza. Compare com \"however much\", que tem sentido parecido mas é um pouco menos formal e pode vir com diferentes verbos."
+        ],
+        "exemplos": [
+          [
+            "Much as I admire his talent, I can't approve his behaviour.",
+            "Por mais que eu admire o talento dele, não posso aprovar o comportamento dele."
+          ],
+          [
+            "Much as we would like to help, our budget is already committed.",
+            "Por mais que quiséssemos ajudar, nosso orçamento já está comprometido."
+          ],
+          [
+            "However much you practise, there will always be bad days.",
+            "Por mais que você treine, sempre haverá dias ruins."
+          ],
+          [
+            "Much as I hate to admit it, she was right.",
+            "Por mais que eu deteste admitir, ela tinha razão."
+          ]
+        ]
+      },
+      {
+        "titulo": "Fórmulas fixas: be that as it may, come what may, whatever it takes",
+        "paragrafos": [
+          "Algumas concessivas são expressões cristalizadas, com o antigo subjuntivo do inglês. \"Be that as it may\" (seja como for, ainda assim) reconhece o argumento do outro e muda de rumo. \"Come what may\" (aconteça o que acontecer) mostra determinação.",
+          "Outras fórmulas úteis: \"say what you will\" (diga o que quiser), \"be it… or…\" (seja… ou…) e \"if need be\" (se for preciso). Elas dão um tom elevado e sofisticado, ideal para textos argumentativos, discursos e redações de exames como o Cambridge C2 Proficiency."
+        ],
+        "exemplos": [
+          [
+            "\"The deadline is unrealistic.\" \"Be that as it may, we have to meet it.\"",
+            "\"O prazo é irreal.\" \"Seja como for, temos que cumpri-lo.\""
+          ],
+          [
+            "Come what may, I'll be there for you.",
+            "Aconteça o que acontecer, estarei ao seu lado."
+          ],
+          [
+            "Every citizen, be it rich or poor, must pay the tax.",
+            "Todo cidadão, seja rico ou pobre, deve pagar o imposto."
+          ],
+          [
+            "Say what you will, the film was a huge success.",
+            "Diga o que quiser, o filme foi um enorme sucesso."
+          ],
+          [
+            "We'll work through the weekend if need be.",
+            "Vamos trabalhar no fim de semana, se for preciso."
+          ]
+        ]
+      },
+      {
+        "titulo": "Erros comuns e como praticar",
+        "paragrafos": [
+          "Erro 1: colocar artigo antes do adjetivo invertido. Diga \"Talented as she is\", e não \"A talented as she is\". Se houver substantivo, a ordem muda: \"Child though he was, he understood\" (sem artigo, num registro bem literário).",
+          "Erro 2: misturar com a comparação \"as… as\". \"Hard as it was\" é concessão (embora tenha sido difícil); \"as hard as it was\" pode ser lido como comparação. Erro 3: exagerar. Essas estruturas são marcantes; uma ou duas por texto bastam para mostrar domínio sem soar artificial.",
+          "Prática sugerida: pegue cinco frases com \"although\" que você já escreveu e reescreva-as com \"adjetivo + as\", \"try as I might\" ou \"much as\". Depois leia em voz alta para sentir o ritmo."
+        ],
+        "exemplos": [
+          [
+            "Although it was difficult, we finished on time. → Difficult as it was, we finished on time.",
+            "Embora fosse difícil, terminamos no prazo."
+          ],
+          [
+            "Although I love my job, I need a break. → Much as I love my job, I need a break.",
+            "Por mais que eu ame meu trabalho, preciso de uma pausa."
+          ]
+        ]
+      }
+    ]
   }
 ]
