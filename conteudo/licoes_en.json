@@ -5360,5 +5360,133 @@
         ]
       }
     ]
+  },
+  {
+    "id": "past-simple-o-que-eu-fiz-ontem",
+    "nivel": "A1",
+    "titulo": "Past simple: contando o que você fez ontem e no fim de semana",
+    "resumo": "Aprenda a falar do passado em inglês com o past simple: o -ed dos verbos regulares, os irregulares mais comuns do dia a dia (went, had, saw, ate), como fazer perguntas e negativas com \"did\" e as palavras que marcam o tempo, como yesterday e last weekend.",
+    "data": "2026-12-06",
+    "blocos": [
+      {
+        "titulo": "Verbos regulares: é só acrescentar -ed",
+        "paragrafos": [
+          "Para dizer o que aconteceu e já terminou, o inglês usa o past simple. A boa notícia: a forma é a mesma para todas as pessoas. \"I worked\", \"she worked\", \"they worked\" — não há conjugação diferente como no português (trabalhei, trabalhou, trabalharam).",
+          "Na maioria dos verbos, basta acrescentar -ed: work → worked, play → played, watch → watched. Se o verbo termina em -e, acrescente só -d (like → liked, live → lived). Se termina em consoante + y, troque o y por -ied (study → studied).",
+          "Cuidado com a pronúncia: o -ed quase nunca vira uma sílaba nova. \"Worked\" soa como \"uôrkt\" e \"played\" como \"plêid\". Só depois de t ou d ele vira \"-id\": wanted (\"uóntid\"), needed (\"nídid\")."
+        ],
+        "exemplos": [
+          [
+            "I worked from home yesterday.",
+            "Eu trabalhei de casa ontem."
+          ],
+          [
+            "We watched a movie on Saturday night.",
+            "Nós assistimos a um filme no sábado à noite."
+          ],
+          [
+            "She studied English for two hours.",
+            "Ela estudou inglês por duas horas."
+          ],
+          [
+            "They lived in Recife in 2020.",
+            "Eles moravam em Recife em 2020."
+          ]
+        ]
+      },
+      {
+        "titulo": "Os irregulares do dia a dia",
+        "paragrafos": [
+          "Alguns verbos muito usados não seguem a regra do -ed e precisam ser memorizados. A boa notícia é que um grupo pequeno aparece o tempo todo: go → went, have → had, see → saw, eat → ate, make → made, get → got, buy → bought, come → came, do → did.",
+          "Uma dica prática: em vez de decorar uma lista enorme, aprenda os irregulares em frases sobre a sua rotina. \"I went to the gym\", \"I had lunch at noon\", \"I bought bread\". Assim eles ficam ligados a situações reais."
+        ],
+        "exemplos": [
+          [
+            "I went to the beach last weekend.",
+            "Eu fui à praia no fim de semana passado."
+          ],
+          [
+            "He had coffee with his friends.",
+            "Ele tomou café com os amigos."
+          ],
+          [
+            "We saw a great show.",
+            "Nós vimos um show ótimo."
+          ],
+          [
+            "I bought a new phone last month.",
+            "Eu comprei um celular novo no mês passado."
+          ]
+        ]
+      },
+      {
+        "titulo": "Negativas e perguntas com did",
+        "paragrafos": [
+          "Para negar ou perguntar, o inglês usa o auxiliar \"did\" — e aí o verbo principal volta para a forma básica, sem -ed e sem forma irregular. O \"did\" já carrega o passado.",
+          "Negativa: I didn't work, she didn't go (e não \"didn't went\"). Pergunta: Did you work? Did she go? Com palavras interrogativas: Where did you go? What did you eat?",
+          "Respostas curtas também usam did: \"Did you like the movie?\" — \"Yes, I did.\" / \"No, I didn't.\""
+        ],
+        "exemplos": [
+          [
+            "I didn't sleep well last night.",
+            "Eu não dormi bem ontem à noite."
+          ],
+          [
+            "Did you call your mother?",
+            "Você ligou para a sua mãe?"
+          ],
+          [
+            "Where did you go on vacation?",
+            "Aonde você foi nas férias?"
+          ],
+          [
+            "She didn't eat breakfast today.",
+            "Ela não tomou café da manhã hoje."
+          ]
+        ]
+      },
+      {
+        "titulo": "Palavras que marcam o passado",
+        "paragrafos": [
+          "Algumas expressões indicam claramente que a ação terminou: yesterday (ontem), last night (ontem à noite), last week / last weekend / last year (semana / fim de semana / ano passado), two days ago (há dois dias), in 2019 (em 2019).",
+          "Repare que \"ago\" vem depois do período: \"three years ago\" = há três anos. E com \"last\" não se usa \"the\": diga \"last Monday\", não \"the last Monday\"."
+        ],
+        "exemplos": [
+          [
+            "I started this course two weeks ago.",
+            "Comecei este curso há duas semanas."
+          ],
+          [
+            "We visited my grandparents last Sunday.",
+            "Nós visitamos meus avós no domingo passado."
+          ],
+          [
+            "What did you do last night?",
+            "O que você fez ontem à noite?"
+          ]
+        ]
+      },
+      {
+        "titulo": "Pratique: o seu fim de semana",
+        "paragrafos": [
+          "Escreva cinco frases sobre o seu último fim de semana: duas com verbos regulares, duas com irregulares e uma negativa. Depois, faça a si mesmo três perguntas com \"did\" e responda em voz alta.",
+          "Exemplo de modelo: \"On Saturday I cleaned the house and cooked lunch. In the afternoon I went to the park and saw some friends. I didn't watch TV.\""
+        ],
+        "exemplos": [
+          [
+            "On Saturday I cleaned the house and cooked lunch.",
+            "No sábado eu limpei a casa e cozinhei o almoço."
+          ],
+          [
+            "In the afternoon I went to the park and saw some friends.",
+            "À tarde eu fui ao parque e vi alguns amigos."
+          ],
+          [
+            "Did you have a good weekend? — Yes, I did!",
+            "Você teve um bom fim de semana? — Sim, tive!"
+          ]
+        ]
+      }
+    ]
   }
 ]
