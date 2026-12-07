@@ -106,9 +106,9 @@ acuminate,,,,əˈkjuːmɪnət,C2,10953,acuminated,acuminated,acuminating,não,n�
 ad-lib,,éd lib,ÉD · LIB,,C2,10256,ad-libed,ad-libed,ad-libing,não,sim,perform without preparation,he extemporized a speech at the wedding
 adapt,adaptar,adépt,a-DÉPT,əˈdæpt,B1,940,adapted,adapted,adapting,não,não,"make fit for, or change to suit a new purpose | adapt or conform oneself to new or different conditions",Adapt our native cuisine to the available food resources of the new country
 add,adicionar; somar,éd,ÉD,æd,A1,226,added,added,adding,não,não,"make an addition (to); join or combine or unite with others; increase the quality, quantity, size or scope of | state or say further | bestow a quality on",We added two students to that dorm room
-add on,,éd án,ÉD · ÁN,,C1,5315,added on,added on,adding on,não,sim,make an addition | add to the very end,Let's add on to this
+add on,acrescentar; incluir a mais,éd án,ÉD · ÁN,,C1,5315,added on,added on,adding on,não,sim,make an addition | add to the very end,Let's add on to this
 add to,,éd tú,ÉD · TÚ,,C2,6508,added to,added to,adding to,não,sim,have an increased effect,This adds to my worries
-add together,,éd taguédâr,ÉD · ta-GUÉ-dâr,,C1,5316,added together,added together,adding together,não,sim,determine the sum of | make an addition by combining numbers,Add all the people in this town to those of the neighboring town
+add together,somar; juntar,éd taguédâr,ÉD · ta-GUÉ-dâr,,C1,5316,added together,added together,adding together,não,sim,determine the sum of | make an addition by combining numbers,Add all the people in this town to those of the neighboring town
 add up,"somar; fazer sentido; bater (contas, histórias)",éd âp,ÉD · ÂP,,C1,4130,added up,added up,adding up,não,sim,to measure up to in kind or quality | determine the sum of | add up in number or quantity,This idea will never amount to anything
 addict,viciar,adikt,a-DIKT,ˈæ.dɪkt,B1,1440,addicted,addicted,addicting,não,não,"to cause (someone or oneself) to become dependent (on something, especially a narcotic drug)",
 addle,confundir; deixar zonzo; estragar (ovo),édal,É-dal,,C1,5007,addled,addled,addling,não,não,mix up or confuse | become rotten,He muddled the issues
@@ -303,7 +303,7 @@ annihilate,aniquilar,anáialeit,a-NÁI-a-leit,əˈnaɪə.leɪt,B2,1846,annihilat
 annotate,,énateit,É-na-teit,,C2,6827,annotated,annotated,annotating,não,não,add explanatory notes to or supply with critical comments | provide interlinear explanations for words or phrases,The scholar annotated the early edition of a famous novel
 announce,anunciar,anáuns,a-NÁUNS,əˈnaʊns,A2,439,announced,announced,announcing,não,não,make known; make an announcement | announce publicly or officially | give the names of,She denoted her feelings clearly
 annoy,irritar; aborrecer,anói,a-NÓI,əˈnɔɪ,A2,456,annoyed,annoyed,annoying,não,não,"cause annoyance in; disturb, especially by minor irritations",Mosquitoes buzzing in my ear really bothers me
-annul,,énal,É-nal,əˈnʌl,C1,5304,annuled,annuled,annuling,não,não,declare invalid | cancel officially,The contract was annulled
+annul,anular; invalidar; cancelar,énal,É-nal,əˈnʌl,C1,5304,annuled,annuled,annuling,não,não,declare invalid | cancel officially,The contract was annulled
 annunciate,,,,,C2,8864,annunciated,annunciated,annunciating,não,não,foreshadow or presage,
 anodise,,,,,C2,9488,anodised,anodised,anodising,não,não,coat a metal with an oxide coat,
 anodize,,,,,C2,9251,anodized,anodized,anodizing,não,não,coat a metal with an oxide coat,
@@ -456,7 +456,7 @@ attend,frequentar; comparecer,aténd,a-TÉND,,A2,393,attended,attended,attending
 attend to,,aténd tú,a-TÉND · TÚ,,C2,6550,attended to,attended to,attending to,não,sim,"get down to; pay attention to; take seriously | work for, or be a servant to","Attend to your duties, please"
 attenuate,,aténiueit,a-TÉN-iu-eit,əˈtɛn.juː.eɪt,C2,7457,attenuated,attenuated,attenuating,não,não,"weaken the consistency of (a chemical substance) | become weaker, in strength, value, or magnitude",
 attest,"atestar, comprovar, testemunhar",atést,a-TÉST,əˈtɛst,C1,3323,attested,attested,attesting,não,não,"provide evidence for; stand as proof of; show by one's behavior, attitude, or external attributes | authenticate, affirm to be true, genuine, or correct, as in an official capacity | give testimony in a court of law",His high fever attested to his illness
-attire,,atáiâr,a-TÁI-âr,əˈtaɪə(ɹ),C1,5326,attired,attired,attiring,não,não,put on special clothes to appear particularly appealing and attractive,"She never dresses up, even when she goes to the opera"
+attire,trajar; vestir (formal),atáiâr,a-TÁI-âr,əˈtaɪə(ɹ),C1,5326,attired,attired,attiring,não,não,put on special clothes to appear particularly appealing and attractive,"She never dresses up, even when she goes to the opera"
 attitudinise,,,,,C2,10994,attitudinised,attitudinised,attitudinising,não,não,assume certain affected attitudes,
 attitudinize,,,,ˌætɪˈtjuːdɪnaɪz,C2,10314,attitudinized,attitudinized,attitudinizing,não,não,assume certain affected attitudes,
 attorn,,,,,C2,10116,attorned,attorned,attorning,não,não,acknowledge a new land owner as one's landlord,he was attorned by the tenants
@@ -554,7 +554,7 @@ bait,iscar; provocar,bêit,BÊIT,,B2,1788,baited,baited,baiting,não,não,"haras
 bake,assar,bêik,BÊIK,beɪk,A2,557,baked,baked,baking,não,não,cook and make edible by putting in a hot oven | prepare with dry heat in an oven | heat by a natural force,bake the potatoes
 balance,equilibrar,bélans,BÉ-lans,ˈbæləns,B2,1901,balanced,balanced,balancing,não,não,bring into balance or equilibrium | compute credits and debits of an account | hold or carry in equilibrium,She has to balance work and her domestic duties
 bald,,bóld,BÓLD,bəʊld,C2,5637,balded,balded,balding,não,não,grow bald; lose hair on one's head,He is balding already
-bale,,bêil,BÊIL,,C1,5302,baled,baled,baling,não,não,make into a bale,bale hay
+bale,enfardar; embalar em fardos,bêil,BÊIL,,C1,5302,baled,baled,baling,não,não,make into a bale,bale hay
 bale out,,bêil áut,BÊIL · ÁUT,,C2,10053,baled out,baled out,baling out,não,sim,remove (water) from a boat by dipping and throwing over the side,
 balk,,bók,BÓK,bɔːk,C2,7371,balked,balked,balking,não,não,refuse to comply,
 balkanise,,bólkanaiz,BÓL-ka-naiz,,C2,9953,balkanised,balkanised,balkanising,não,não,"divide a territory into small, hostile states",
@@ -1105,7 +1105,7 @@ brake,frear; travar,brêik,BRÊIK,,C1,3794,braked,braked,braking,não,não,stop 
 branch,ramificar-se; bifurcar-se; expandir (branch out),bréntch,BRÉNTCH,bɹɑːntʃ,C1,4476,branched,branched,branching,não,não,grow and send out branches or branch-like structures | divide into two or more branches so as to form a fork,these plants ramify early and get to be very large
 branch out,,bréntch áut,BRÉNTCH · ÁUT,,C2,7926,branched out,branched out,branching out,não,sim,vary in order to spread risk or to expand,The company diversified
 brand,marcar; rotular,brénd,BRÉND,bɹænd,B2,1749,branded,branded,branding,não,não,burn with a branding iron to indicate ownership; of animals | to accuse or condemn or openly or formally or brand as disgraceful | mark with a brand or trademark,He denounced the government action
-brandish,,bréndich,BRÉN-dich,ˈbɹændɪʃ,C1,5323,brandished,brandished,brandishing,não,não,move or swing back and forth | exhibit aggressively,She waved her gun
+brandish,brandir; empunhar de forma ameaçadora; exibir,bréndich,BRÉN-dich,ˈbɹændɪʃ,C1,5323,brandished,brandished,brandishing,não,não,move or swing back and forth | exhibit aggressively,She waved her gun
 brandmark,,,,,C2,10605,brandmarked,brandmarked,brandmarking,não,não,mark with a brand or trademark,when this product is not branded it sells for a lower price
 brattice,,,,,C2,11026,bratticed,bratticed,bratticing,não,não,"supply with a brattice, to ventilate mines",
 brattle,,brétal,BRÉ-tal,ˈbɹætəl,C2,7983,brattled,brattled,brattling,não,não,make a rattling sound,clattering dishes
@@ -1331,7 +1331,7 @@ bus,transportar de ônibus,bâs,BÂS,bʌs,B1,1225,bussed,bussed,bussing,não,nã
 bush,cobrir de arbustos; espalhar-se como arbusto,buch,BUCH,,C1,4961,bushed,bushed,bushing,não,não,provide with a bushing,
 bush out,,buch áut,BUCH · ÁUT,,C2,7800,bushed out,bushed out,bushing out,não,sim,grow outward,the plant quickly bushed out
 bushel,,buchal,BU-chal,ˈbʊʃəl,C2,8685,busheled,busheled,busheling,não,não,restore by replacing a part or putting together what is torn or broken,She repaired her TV set
-bushwhack,,buchuék,BUCH-uék,,C1,5312,bushwhacked,bushwhacked,bushwhacking,não,não,wait in hiding to attack | live in the bush as a fugitive or as a guerilla | cut one's way through the woods or bush,
+bushwhack,abrir caminho no mato; emboscar,buchuék,BUCH-uék,,C1,5312,bushwhacked,bushwhacked,bushwhacking,não,não,wait in hiding to attack | live in the bush as a fugitive or as a guerilla | cut one's way through the woods or bush,
 busk,,bâsk,BÂSK,,C2,6666,busked,busked,busking,não,não,play music in a public place and solicit money for it,three young men were busking in the plaza
 buss,,bâs,BÂS,,C2,6728,bussed,bussed,bussing,não,não,"touch with the lips or press the lips (against someone's mouth or other body part) as an expression of love, greeting, etc.",The newly married couple kissed
 bust,quebrar; flagrar; prender,bâst,BÂST,,A2,388,busted/bust,busted/bust,busting,sim,não,"ruin completely | search without warning, make a sudden surprise attack on | separate or cause to separate abruptly",He busted my radio!
@@ -1686,7 +1686,7 @@ charcoal,,tchárkoul,TCHÁR-koul,ˈtʃɑː.kəʊl,C2,9268,charcoaled,charcoaled,
 charge,cobrar; carregar (bateria); acusar,tchárdj,TCHÁRDJ,t͡ʃɑːd͡ʒ,A1,261,charged,charged,charging,não,não,"to make a rush at or sudden attack upon, as in battle | blame for, make a claim of wrongdoing or misbehavior against | demand payment",he saw Jess charging at him with a pitchfork
 charge up,carregar (bateria); animar; entusiasmar,tchárdj âp,TCHÁRDJ · ÂP,,C1,5056,charged up,charged up,charging up,não,sim,"cause to be agitated, excited, or roused",The speaker charged up the crowd with his inflammatory remarks
 chariot,conduzir uma biga; transportar em carruagem (arcaico),tchériat,TCHÉ-ri-at,ˈt͡ʃæɹɪət,C1,4767,charioted,charioted,charioting,não,não,transport in a chariot | ride in a chariot,
-charleston,,tchárlstan,TCHÁRL-stan,,C1,5317,charlestoned,charlestoned,charlestoning,não,não,dance the Charleston,
+charleston,dançar o charleston,tchárlstan,TCHÁRL-stan,,C1,5317,charlestoned,charlestoned,charlestoning,não,não,dance the Charleston,
 charm,encantar; seduzir,tchárm,TCHÁRM,,A2,659,charmed,charmed,charming,não,não,"attract; cause to be enamored | control by magic spells, as by practicing witchcraft | protect through supernatural powers or charms",She captured all the men's hearts
 chart,mapear,tchárt,TCHÁRT,tʃɑɹt,B2,2350,charted,charted,charting,não,não,make a chart of | plan in detail | represent by means of a graph,chart the territory
 charter,fretar,tchártâr,TCHÁR-târ,ˈt͡ʃɑːtə,B2,2611,chartered,chartered,chartering,não,não,hold under a lease or rental agreement; of goods and services | grant a charter to | engage for service under a term of contract,We took an apartment on a quiet street
@@ -1942,7 +1942,7 @@ club,,klâb,KLÂB,klʌb,C2,6413,clubbed,clubbed,clubbing,não,não,unite with a 
 cluck,cacarejar; estalar a língua (em desaprovação),klâk,KLÂK,klʌk,C1,3273,clucked,clucked,clucking,não,não,"make a clucking sounds, characteristic of hens",
 clue,dar pista,klú,KLÚ,kluː,B2,2866,clued,clued,cluing,não,não,roll into a ball,
 clue in,,klú in,KLÚ · IN,,C2,7167,clued in,clued in,cluing in,não,sim,provide someone with a clue,Can you clue me in?
-clump,,klâmp,KLÂMP,klʌmp,C1,5311,clumped,clumped,clumping,não,não,make or move along with a sound as of a horse's hooves striking the ground | come together as in a cluster or flock | walk clumsily,The poets constellate in this town every summer
+clump,agrupar-se; amontoar; andar com passos pesados,klâmp,KLÂMP,klʌmp,C1,5311,clumped,clumped,clumping,não,não,make or move along with a sound as of a horse's hooves striking the ground | come together as in a cluster or flock | walk clumsily,The poets constellate in this town every summer
 clunk,,klânk,KLÂNK,klʌŋk,C1,5497,clunked,clunked,clunking,não,não,make or move along with a sound as of a horse's hooves striking the ground,
 cluster,agrupar-se,klâstâr,KLÂ-stâr,ˈklʌstə,B2,2786,clustered,clustered,clustering,não,não,come together as in a cluster or flock | gather or cause to gather into a cluster,The poets constellate in this town every summer
 clutch,agarrar com força; segurar firme; apertar contra si,klâtch,KLÂTCH,,C1,4218,clutched,clutched,clutching,não,não,"take into your hands deliberately | hold firmly, usually with one's hands | affect",The sales clerk quickly seized the money on the counter
@@ -2343,7 +2343,7 @@ cordon off,,kórdan óf,KÓR-dan · ÓF,,C2,9993,cordoned off,cordoned off,cordo
 corduroy,,kórdâroi,KÓR-dâr-oi,ˈkɔːdəɹɔɪ,C2,9084,corduroyed,corduroyed,corduroying,não,não,build (a road) from logs laid side by side,
 core,,kór,KÓR,,C2,8356,cored,cored,coring,não,não,remove the core or center from,core an apple
 core out,,kór áut,KÓR · ÁUT,,C2,7882,cored out,cored out,coring out,não,sim,remove the interior of,hollow out a tree trunk
-cork,,kórk,KÓRK,,C1,5313,corked,corked,corking,não,não,close a bottle with a cork | stuff with cork,The baseball player stuffed his bat with cork to make it lighter
+cork,arrolhar; tampar com rolha,kórk,KÓRK,,C1,5313,corked,corked,corking,não,não,close a bottle with a cork | stuff with cork,The baseball player stuffed his bat with cork to make it lighter
 cork up,,kórk âp,KÓRK · ÂP,,C2,9387,corked up,corked up,corking up,não,sim,close a bottle with a cork,
 corkscrew,,kórkskru,KÓRK-skru,ˈkɔːk.skɹuː,C2,6676,corkscrewed,corkscrewed,corkscrewing,não,não,move in a spiral or zigzag course,
 corn,,kórn,KÓRN,,C2,8818,corned,corned,corning,não,não,feed (cattle) with corn | preserve with large-grained rock salt,corned beef
@@ -2445,7 +2445,7 @@ crape,,,,kɹeɪp,C2,9732,craped,craped,craping,não,não,cover or drape with cra
 crash,bater (veículo); travar (sistema),kréch,KRÉCH,,A2,378,crashed,crashed,crashing,não,não,"fall or come down violently | move with, or as if with, a crashing noise | undergo damage or destruction on impact",The branch crashed down on my car
 crash land,,kréch lénd,KRÉCH · LÉND,,C2,6742,crashed land,crashed land,crashing land,não,sim,make an emergency landing,
 crash-dive,,kréch dáiv,KRÉCH · DÁIV,,C2,8039,crash-dived,crash-dived,crash-diving,não,sim,descend steeply and rapidly,
-crate,,krêit,KRÊIT,kɹeɪt,C1,5324,crated,crated,crating,não,não,put into a crate; as for protection,crate the paintings before shipping them to the museum
+crate,engradar; embalar em caixote,krêit,KRÊIT,kɹeɪt,C1,5324,crated,crated,crating,não,não,put into a crate; as for protection,crate the paintings before shipping them to the museum
 craunch,,,,,C2,11107,craunched,craunched,craunching,não,não,press or grind with a crushing noise,
 crave,desejar intensamente,krêiv,KRÊIV,kɹeɪv,B1,1238,craved,craved,craving,não,não,"have a craving, appetite, or great desire for | plead or ask for earnestly",
 crawfish,,krófich,KRÓ-fich,ˈkɹɒˌfɪʃ,C2,9527,crawfished,crawfished,crawfishing,não,não,make a retreat from an earlier commitment or activity,We'll have to crawfish out from meeting with him
@@ -2480,7 +2480,7 @@ crepitate,,,,,C2,11108,crepitated,crepitated,crepitating,não,não,make a crackl
 crescendo,,krichéndou,kri-CHÉN-dou,kɹɪˈʃɛn.dəʊ,C2,8786,crescendoed,crescendoed,crescendoing,não,não,grow louder,The music crescendoes here
 crest,,krést,KRÉST,kɹɛst,C2,6094,crested,crested,cresting,não,não,lie at the top of | reach a high point,Snow capped the mountains
 crew,tripular; fazer parte da tripulação; trabalhar como equipe,krú,KRÚ,,C1,4540,crewed,crewed,crewing,não,não,serve as a crew member on,
-crib,,krib,KRIB,kɹɪb,C1,5297,cribbed,cribbed,cribbing,não,não,"use a crib, as in an exam | take unauthorized (intellectual material) | line with beams or planks",crib a construction hole
+crib,colar (na prova); plagiar; confinar em espaço pequeno,krib,KRIB,kɹɪb,C1,5297,cribbed,cribbed,cribbing,não,não,"use a crib, as in an exam | take unauthorized (intellectual material) | line with beams or planks",crib a construction hole
 crick,,krik,KRIK,,C2,6951,cricked,cricked,cricking,não,não,twist (a body part) into a strained position,crick your neck
 cricket,jogar críquete,krikat,KRI-kat,,C1,4701,cricketed,cricketed,cricketing,não,não,play cricket,
 criminalise,,krimanalaiz,KRI-ma-na-laiz,,C2,8920,criminalised,criminalised,criminalising,não,não,declare illegal; outlaw,Marijuana is criminalized in the U.S.
@@ -2489,7 +2489,7 @@ criminate,,,,,C2,9297,criminated,criminated,criminating,não,não,bring an accus
 crimp,,krimp,KRIMP,,C2,7241,crimped,crimped,crimping,não,não,make ridges into by pinching together | curl tightly,crimp hair
 crimson,,krimzan,KRIM-zan,ˈkɹɪmzən,C2,9056,crimsoned,crimsoned,crimsoning,não,não,"turn red, as if in embarrassment or shame",The girl blushed when a young man whistled as she walked by
 cringe,,krindj,KRINDJ,kɹɪnd͡ʒ,C2,6321,cringed,cringed,cringing,não,não,"draw back, as with fear or pain | show submission or fear",she flinched when they showed the slaughtering of the calf
-crinkle,,,,ˈkɹɪŋkəl,C1,5337,crinkled,crinkled,crinkling,não,não,"make wrinkles or creases on a smooth surface; make a pressed, folded or wrinkled line in; ‘crisp’ is archaic | become wrinkled or crumpled or creased",The dress got wrinkled
+crinkle,enrugar; amassar; amarrotar,,,ˈkɹɪŋkəl,C1,5337,crinkled,crinkled,crinkling,não,não,"make wrinkles or creases on a smooth surface; make a pressed, folded or wrinkled line in; ‘crisp’ is archaic | become wrinkled or crumpled or creased",The dress got wrinkled
 cripple,aleijar; paralisar,kripal,KRI-pal,ˈkɹɪpl,B1,1187,crippled,crippled,crippling,não,não,"deprive of strength or efficiency; make useless or worthless | deprive of the use of a limb, especially a leg",This measure crippled our efforts
 crisp,,krisp,KRISP,kɹɪsp,C2,7652,crisped,crisped,crisping,não,não,"make wrinkles or creases on a smooth surface; make a pressed, folded or wrinkled line in; ‘crisp’ is archaic | make brown and crisp by heating",The dress got wrinkled
 crispen,,krispan,KRI-span,,C2,9622,crispened,crispened,crispening,não,não,make brown and crisp by heating,toast bread
@@ -2545,8 +2545,8 @@ crush,esmagar,krâch,KRÂCH,kɹʌʃ,A2,544,crushed,crushed,crushing,não,não,"c
 crush out,,krâch áut,KRÂCH · ÁUT,,C2,7497,crushed out,crushed out,crushing out,não,sim,extinguish by crushing,stub out your cigarette now
 crust,,krâst,KRÂST,kɹʌst,C2,6208,crusted,crusted,crusting,não,não,form a crust or form into a crust,The bread crusted in the oven
 cry,chorar; gritar,krái,KRÁI,kɹaɪ̯,A1,211,cried,cried,crying,não,não,"utter a sudden loud cry | shed tears because of sadness, rage, or pain | utter aloud; often with surprise, horror, or joy",she cried with pain when the doctor inserted the needle
-cry for,,krái fór,KRÁI · FÓR,,C1,5330,cried for,cried for,crying for,não,sim,need badly or desperately,This question cries out for an answer
-cry out,,krái áut,KRÁI · ÁUT,,C1,5331,cried out,cried out,crying out,não,sim,"utter aloud; often with surprise, horror, or joy",‘I won!’ he exclaimed
+cry for,clamar por; implorar; precisar muito de,krái fór,KRÁI · FÓR,,C1,5330,cried for,cried for,crying for,não,sim,need badly or desperately,This question cries out for an answer
+cry out,gritar; exclamar; clamar,krái áut,KRÁI · ÁUT,,C1,5331,cried out,cried out,crying out,não,sim,"utter aloud; often with surprise, horror, or joy",‘I won!’ he exclaimed
 cry out for,,krái áut fór,KRÁI · ÁUT · FÓR,,C2,8138,cried out for,cried out for,crying out for,não,sim,need badly or desperately,This question cries out for an answer
 crystalise,,,,,C2,9838,crystalised,crystalised,crystalising,não,não,make free from confusion or ambiguity; make clear | cause to form crystals or assume crystalline form | assume crystalline form; become crystallized,Could you clarify these remarks?
 crystalize,,,,ˈkɹɪstəlaɪz,C2,8670,crystalized,crystalized,crystalizing,não,não,make free from confusion or ambiguity; make clear | cause to form crystals or assume crystalline form | assume crystalline form; become crystallized,Could you clarify these remarks?
@@ -2955,7 +2955,7 @@ deserve,merecer,dizârv,di-ZÂRV,dɪˈzɜːv,A1,175,deserved,deserved,deserving,
 desex,,,,,C2,8971,desexed,desexed,desexing,não,não,make infertile,"in some countries, people with genetically transmissible disabilities are sterilized"
 desexualise,,,,,C2,10226,desexualised,desexualised,desexualising,não,não,direct one's libidinous urges into another direction | make infertile,"in some countries, people with genetically transmissible disabilities are sterilized"
 desexualize,,,,,C2,9426,desexualized,desexualized,desexualizing,não,não,direct one's libidinous urges into another direction | make infertile,"in some countries, people with genetically transmissible disabilities are sterilized"
-desiccate,,déssakeit,DÉ-sa-keit,ˈdɛsɪkeɪt,C1,5305,desiccated,desiccated,desiccating,não,não,preserve by removing all water and liquids from | remove water from | lose water or moisture,carry dehydrated food on your camping trip
+desiccate,dessecar; desidratar; secar completamente,déssakeit,DÉ-sa-keit,ˈdɛsɪkeɪt,C1,5305,desiccated,desiccated,desiccating,não,não,preserve by removing all water and liquids from | remove water from | lose water or moisture,carry dehydrated food on your camping trip
 design,projetar; desenhar,dizáin,di-ZÁIN,dɪˈzaɪn,A2,575,designed,designed,designing,não,não,make or work out a plan for; devise | plan or create the design for something; create or execute in an artistic or highly skilled manner | conceive or fashion in the mind; invent,They contrived to murder their boss
 designate,designar,dézagneit,DÉ-zag-neit,ˈdɛzɪɡ.nət,B1,1424,designated,designated,designating,não,não,"assign a name or title to | give an assignment to (a person) to a post, or assign a task to (a person) | indicate a place, direction, person, or thing; either spatially or figuratively",I showed the customer the glove section
 desire,desejar,dizáiâr,di-ZÁI-âr,dɪˈzaɪə,B1,1017,desired,desired,desiring,não,não,feel or have a desire for; want strongly | expect and wish | express a desire for,I want to go home now
@@ -3154,7 +3154,7 @@ disembody,desencarnar; separar do corpo,dissibádi,di-si-BÁ-di,,C1,4327,disembo
 disembowel,eviscerar; estripar,,,,C1,4620,disemboweled,disemboweled,disemboweling,não,não,remove the entrails of,draw a chicken
 disembroil,,,,,C2,11169,disembroiled,disembroiled,disembroiling,não,não,free from involvement or entanglement,How can I disentangle myself from her personal affairs?
 disenable,,,,,C2,10628,disenabled,disenabled,disenabling,não,não,make unable to perform a certain action,disable this command on your computer
-disenchant,,,,ˌdɪsɪnˈtʃɑːnt,C1,5338,disenchanted,disenchanted,disenchanting,não,não,free from enchantment,
+disenchant,desencantar; desiludir,,,ˌdɪsɪnˈtʃɑːnt,C1,5338,disenchanted,disenchanted,disenchanting,não,não,free from enchantment,
 disencumber,,,,,C2,9811,disencumbered,disencumbered,disencumbering,não,não,release from entanglement of difficulty,I cannot extricate myself from this task
 disenfranchise,privar do direito de voto; marginalizar; tirar direitos,dissinfréntchaiz,di-sin-FRÉN-tchaiz,ˌdɪs.ɪnˈfɹæn.tʃaɪz,C1,4720,disenfranchised,disenfranchised,disenfranchising,não,não,deprive of voting rights,
 disengage,desengatar; desligar-se,dissinguêidj,di-sin-GUÊIDJ,ˌdɪsɪŋˈɡeɪdʒ,B2,2541,disengaged,disengaged,disengaging,não,não,"release from something that holds fast, connects, or entangles | free or remove obstruction from | become free",I want to disengage myself from his influence
@@ -4108,7 +4108,7 @@ fight off,repelir; rechaçar; resistir a (doença),fáit óf,FÁIT · ÓF,,C1,34
 figure,imaginar; calcular; concluir,figiâr,FIG-iâr,ˈfɪɡjɚ,A1,286,figured,figured,figuring,não,não,judge to be probable | be or play a part of or in | imagine; conceive of; see in one's mind,Elections figure prominently in every government program
 figure out,descobrir; entender; resolver; sacar,figiâr áut,FIG-iâr · ÁUT,,C1,4645,figured out,figured out,figuring out,não,sim,find the solution to (a problem or question) or understand the meaning of,did you solve the problem?
 figure skate,,figiâr skêit,FIG-iâr · SKÊIT,,C2,9216,figured skate,figured skate,figuring skate,não,sim,dance on skates,
-filch,,filtch,FILTCH,fɪltʃ,C1,5340,filched,filched,filching,não,não,make off with belongings of others,
+filch,surrupiar; afanar (gíria),filtch,FILTCH,fɪltʃ,C1,5340,filched,filched,filching,não,não,make off with belongings of others,
 file,arquivar; protocolar; lixar,fáil,FÁIL,,A2,461,filed,filed,filing,não,não,record in a public office or in a court of law | smooth with a file | proceed in line,file for divorce
 file away,arquivar; guardar (na memória); lixar (até remover),fáil auêi,FÁIL · a-UÊI,,C1,4917,filed away,filed away,filing away,não,sim,place in a container for keeping records | put into an archive,"File these bills, please"
 file in,,fáil in,FÁIL · IN,,C2,6174,filed in,filed in,filing in,não,sim,enter by marching in a file,
@@ -4203,7 +4203,7 @@ flavour,,flêivâr,FLÊI-vâr,,C2,5680,flavoured,flavoured,flavouring,não,não,
 flaw,danificar,fló,FLÓ,ˈflɔː,B2,2777,flawed,flawed,flawing,não,não,add a flaw or blemish to; make imperfect or defective,
 flay,"esfolar, tirar a pele; criticar duramente",flêi,FLÊI,,C1,3098,flayed,flayed,flaying,não,não,strip the skin off,
 fleck,,flék,FLÉK,flɛk,C2,7744,flecked,flecked,flecking,não,não,make a spot or mark onto,The wine spotted the tablecloth
-fledge,,flédj,FLÉDJ,flɛdʒ,C1,5335,fledged,fledged,fledging,não,não,"feed, care for, and rear young birds for flight | decorate with feathers | grow feathers",fledge an arrow
+fledge,empenar; criar penas; criar (filhote) até voar,flédj,FLÉDJ,flɛdʒ,C1,5335,fledged,fledged,fledging,não,não,"feed, care for, and rear young birds for flight | decorate with feathers | grow feathers",fledge an arrow
 flee,fugir,flí,FLÍ,fliː,A2,482,fled,fled,fleeing,sim,não,run away quickly,He threw down his gun and fled
 fleece,,flís,FLÍS,fliːs,C1,5495,fleeced,fleeced,fleecing,não,não,rip off; ask an unreasonable price | shear the wool from,shear sheep
 fleer,,flir,FLIR,flɪə(ɹ),C2,10365,fleered,fleered,fleering,não,não,to smirk contemptuously,
@@ -4555,7 +4555,7 @@ gather in,,guédâr in,GUÉ-dâr · IN,,C2,7327,gathered in,gathered in,gatherin
 gather up,,guédâr âp,GUÉ-dâr · ÂP,,C2,6328,gathered up,gathered up,gathering up,não,sim,take and lift upward | gather or collect,You can get the results on Monday
 gauffer,,,,,C2,11240,gauffered,gauffered,gauffering,não,não,make wavy with a heated goffering iron,goffer the trim of the dress
 gauge,medir; avaliar; aferir; estimar,guêidj,GUÊIDJ,ˈɡeɪdʒ,C1,4272,gauged,gauged,gauging,não,não,"judge tentatively or form an estimate of (quantities or time) | rub to a uniform size | determine the capacity, volume, or contents of by measurement and calculation",I estimate this chicken to weigh three pounds
-gawk,,gók,GÓK,,C1,5309,gawked,gawked,gawking,não,não,look with amazement; look stupidly,
+gawk,olhar boquiaberto; ficar embasbacado; encarar,gók,GÓK,,C1,5309,gawked,gawked,gawking,não,não,look with amazement; look stupidly,
 gawp,,,,,C2,5667,gawped,gawped,gawping,não,não,look with amazement; look stupidly,
 gaze,contemplar; olhar fixamente,guêiz,GUÊIZ,ɡeɪz,B2,2502,gazed,gazed,gazing,não,não,look at with fixed eyes,The students stared at the teacher with amazement
 gazette,,gazét,ga-ZÉT,ɡəˈzɛt,C2,6276,gazetted,gazetted,gazetting,não,não,publish in a gazette,
@@ -4971,7 +4971,7 @@ handcolor,,,,,C2,11259,handcolored,handcolored,handcoloring,não,não,color by h
 handcolour,,,,,C2,11260,handcoloured,handcoloured,handcolouring,não,não,color by hand,Some old photographs are handcolored
 handcraft,,réndkréft,RÉND-kréft,,C2,5546,handcrafted,handcrafted,handcrafting,não,não,make something by hand,We handcraft all our paper
 handcuff,algemar,réndkaf,RÉND-kaf,ˈhændˌkʌf,B2,1893,handcuffed,handcuffed,handcuffing,não,não,confine or restrain with or as if with manacles or handcuffs,The police handcuffed the suspect at the scene of the crime
-handicap,,réndikép,RÉN-di-kép,ˈhændɪkæp,C1,5341,handicapped,handicapped,handicapping,não,não,injure permanently | attempt to forecast the winner (especially in a horse race) and assign odds for or against a contestant | put at a disadvantage,He was disabled in a car accident
+handicap,prejudicar; dificultar; pôr em desvantagem,réndikép,RÉN-di-kép,ˈhændɪkæp,C1,5341,handicapped,handicapped,handicapping,não,não,injure permanently | attempt to forecast the winner (especially in a horse race) and assign odds for or against a contestant | put at a disadvantage,He was disabled in a car accident
 handle,lidar com; manusear,réndal,RÉN-dal,,A1,187,handled,handled,handling,não,não,"be in charge of, act on, or dispose of | interact in a certain way | act on verbally or in some form of artistic expression",I can deal with this crew of workers
 handle with kid gloves,,réndal uid kid glâvz,RÉN-dal · UID · KID · GLÂVZ,,C2,10704,handled with kid gloves,handled with kid gloves,handling with kid gloves,não,sim,handle with great care and sensitivity,You have to handle the students with kid gloves
 handstamp,,,,,C2,10864,handstamped,handstamped,handstamping,não,não,"stamp with a rubber stamp, usually an indication of official approval on a document",
@@ -4989,7 +4989,7 @@ hang out,passar o tempo; sair com amigos; pendurar (roupa) para secar,réng áut
 hang together,ser coerente; fazer sentido; manter-se unidos,réng taguédâr,RÉNG · ta-GUÉ-dâr,,C1,4306,hung together,hung together,hanging together,sim,sim,be connected,In my heart I can make the world hang together
 hang up,desligar (telefone),réng âp,RÉNG · ÂP,,B2,2613,hung up,hung up,hanging up,sim,sim,put a telephone receiver back in its cradle | cause to be hanging or suspended | interrupt a telephone conversation,Hang that picture on the wall
 hanker,ansiar; desejar muito (hanker after/for),réngkâr,RÉNG-kâr,,C1,4450,hankered,hankered,hankering,não,não,desire strongly or persistently,
-hap,,rép,RÉP,,C1,5310,happed,happed,happing,não,não,come to pass,What is happening?
+hap,acontecer por acaso (arcaico),rép,RÉP,,C1,5310,happed,happed,happing,não,não,come to pass,What is happening?
 happen,acontecer; ocorrer,répan,RÉ-pan,ˈhæpən,A1,18,happened,happened,happening,não,não,"come to pass | happen, occur, or be the case in the course of events or by chance | chance to be or do something, without intention or causation",What is happening?
 happen upon,,répan apán,RÉ-pan · a-PÁN,,C2,5526,happened upon,happened upon,happening upon,não,sim,find unexpectedly,the archeologists chanced upon an old tomb
 harangue,,râréng,râr-ÉNG,həˈɹæŋ,C2,7436,harangued,harangued,haranguing,não,não,deliver a harangue to; address forcefully,
@@ -5064,7 +5064,7 @@ head for the hills,,réd fór da rilz,RÉD · FÓR · DA · RILZ,,C2,10581,heade
 head home,ir para casa,réd rôum,RÉD · RÔUM,,B2,2740,headed home,headed home,heading home,não,sim,return home,"After the movie, we went home"
 head off,interceptar; partir,réd óf,RÉD · ÓF,,B2,2741,headed off,headed off,heading off,não,sim,prevent the occurrence of; prevent from happening; to protect from or to keep away anything undesirable; to ward off,Let's avoid a confrontation
 head up,chefiar,réd âp,RÉD · ÂP,,B2,2742,headed up,headed up,heading up,não,sim,be the first or leading member of (a group) and excel,This student heads the class
-headbutt,,,,ˈhɛdbʌt,C1,5345,headbutted,headbutted,headbutting,não,não,butt with the head,The soccer player headbutted his opponent and was sent off the field
+headbutt,dar uma cabeçada,,,ˈhɛdbʌt,C1,5345,headbutted,headbutted,headbutting,não,não,butt with the head,The soccer player headbutted his opponent and was sent off the field
 headline,ser atração principal,rédlain,RÉD-lain,ˈhɛd.laɪn,B2,2055,headlined,headlined,headlining,não,não,"publicize widely or highly, as if with a headline | provide (a newspaper page or a story) with a headline",
 headquarter,sediar; instalar a sede; ter sede em,rédkuortâr,RÉD-kuor-târ,,C1,4318,headquartered,headquartered,headquartering,não,não,provide with headquarters,the company is headquartered in New Jersey
 heal,curar; cicatrizar,ríl,RÍL,,A2,399,healed,healed,healing,não,não,"heal or recover | get healthy again | provide a cure for, make healthy again",My broken leg is mending
@@ -6186,7 +6186,7 @@ lose it,perder a cabeça; perder o controle; surtar (gíria),lúz it,LÚZ · IT,
 lose one's temper,,lúz uânz témpâr,LÚZ · UÂNZ · TÉM-pâr,luːz wʌnz tɛmpə(ɹ),C2,11336,lost one's temper,lost one's temper,losing one's temper,sim,sim,get very angry and fly into a rage,The professor combusted when the student didn't know the answer to a very elementary question
 lose sight of,,lúz sáit âv,LÚZ · SÁIT · ÂV,,C2,8667,lost sight of,lost sight of,losing sight of,sim,sim,be no longer able to see,We lost sight of the tower as we pulled out of the harbor
 lose track,,lúz trék,LÚZ · TRÉK,,C2,5840,lost track,lost track,losing track,sim,sim,fail to keep informed or aware,"She has so many books, she just lost track and cannot find this volume"
-lot,,lát,LÁT,lɒt,C1,5329,lotted,lotted,lotting,não,não,"divide into lots, as of land, for example | administer or bestow, as in small portions",administer critical remarks to everyone present
+lot,lotear; dividir em lotes; sortear,lát,LÁT,lɒt,C1,5329,lotted,lotted,lotting,não,não,"divide into lots, as of land, for example | administer or bestow, as in small portions",administer critical remarks to everyone present
 louden,,láudan,LÁU-dan,ˈlaʊdn̩,C2,8500,loudened,loudened,loudening,não,não,become louder | cause to become loud,The room loudened considerably
 lounge,"descansar, relaxar, ficar à toa (recostado)",láundj,LÁUNDJ,laʊndʒ,C1,3293,lounged,lounged,lounging,não,não,sit or recline comfortably | be about a place without any apparent purpose,He was lounging on the sofa
 lounge about,,láundj abáut,LÁUNDJ · a-BÁUT,,C2,8740,lounged about,lounged about,lounging about,não,sim,be lazy or idle,Her son is just bumming around all day
@@ -6233,7 +6233,7 @@ macerate,,,,ˈmæs.ə.ɹeɪt,C2,7340,macerated,macerated,macerating,não,não,"s
 machicolate,,,,,C2,11340,machicolated,machicolated,machicolating,não,não,supply with projecting galleries,machicolate the castle walls
 machinate,,,,ˈmækɪneɪt,C2,9408,machinated,machinated,machinating,não,não,"arrange by systematic planning and united effort | engage in plotting or enter into a conspiracy, swear together",machinate a plot
 machine,usinar,machín,ma-CHÍN,məˈʃin,B2,2730,machined,machined,machining,não,não,"turn, shape, mold, or otherwise finish by machinery | make by machinery",The Americans were machining while others still hand-made cars
-machine gun,,machín gân,ma-CHÍN · GÂN,,C1,5319,machined gun,machined gun,machining gun,não,sim,shoot with a machine gun,
+machine gun,metralhar,machín gân,ma-CHÍN · GÂN,,C1,5319,machined gun,machined gun,machining gun,não,sim,shoot with a machine gun,
 machine wash,,machín uách,ma-CHÍN · UÁCH,,C2,6390,machined wash,machined wash,machining wash,não,sim,wash by machine,Can these shirts be machine-washed?
 machine-wash,,machín uách,ma-CHÍN · UÁCH,,C2,6391,machine-washed,machine-washed,machine-washing,não,sim,wash by machine,Can these shirts be machine-washed?
 macrame,,mékramei,MÉ-kra-mei,,C2,9414,macramed,macramed,macraming,não,não,make knotted patterns,macrame a plant holder
@@ -6757,7 +6757,7 @@ netmail,,,,,C2,11369,netmailed,netmailed,netmailing,não,não,communicate electr
 nett,,nét,NÉT,,C2,5705,netted,netted,netting,não,não,catch with a net,net a fish
 nettle,,nétal,NÉ-tal,ˈnɛt(ə)l,C1,5421,nettled,nettled,nettling,não,não,"sting with or as with nettles and cause a stinging pain or sensation | cause annoyance in; disturb, especially by minor irritations",Mosquitoes buzzing in my ear really bothers me
 network,fazer networking; conectar em rede,nétuârk,NÉ-tuârk,nɛtwɜːk,C1,5186,networked,networked,networking,não,não,communicate with and within a group,You have to network if you want to get a good job
-neuter,,nútâr,NÚ-târ,ˈnjuːtə,C1,5299,neutered,neutered,neutering,não,não,remove the ovaries of,Is your cat spayed?
+neuter,castrar; esterilizar (animal); neutralizar,nútâr,NÚ-târ,ˈnjuːtə,C1,5299,neutered,neutered,neutering,não,não,remove the ovaries of,Is your cat spayed?
 neutralise,neutralizar; anular,nútralaiz,NÚ-tra-laiz,,C1,4059,neutralised,neutralised,neutralising,não,não,get rid of (someone who may be a threat) by killing | make incapable of military action | make ineffective by counterbalancing the effect of,The mafia liquidated the informer
 neutralize,neutralizar,nútralaiz,NÚ-tra-laiz,,B2,1755,neutralized,neutralized,neutralizing,não,não,make politically neutral and thus inoffensive | make ineffective by counterbalancing the effect of | oppose and mitigate the effects of by contrary actions,The treaty neutralized the small republic
 nibble,mordiscar; beliscar (comida),nibal,NI-bal,ˈnɪbəl,C1,3576,nibbled,nibbled,nibbling,não,não,bite off very small pieces | bite gently | eat intermittently; take small bites of,She nibbled on her cracker
@@ -6887,7 +6887,7 @@ opsonize,,,,,C2,11383,opsonized,opsonized,opsonizing,não,não,make (cells) more
 opt,optar,ápt,ÁPT,ɒpt,B2,2442,opted,opted,opting,não,não,select as an alternative over another,I always choose the fish over the meat courses in this restaurant
 opt out,,ápt áut,ÁPT · ÁUT,,C2,10397,opted out,opted out,opting out,não,sim,"choose not to do something, as out of fear of failing",She copped out when she was supposed to get into the hang glider
 optimise,,áptamaiz,ÁP-ta-maiz,,C2,7947,optimised,optimised,optimising,não,não,make optimal; get the most out of; use best | modify to achieve maximum efficiency in storage capacity or time or cost | act as an optimist and take a sunny view of the world,optimize your resources
-optimize,,áptamaiz,ÁP-ta-maiz,ˈɑptɪmaɪz,C1,5301,optimized,optimized,optimizing,não,não,make optimal; get the most out of; use best | modify to achieve maximum efficiency in storage capacity or time or cost | act as an optimist and take a sunny view of the world,optimize your resources
+optimize,otimizar; aperfeiçoar ao máximo,áptamaiz,ÁP-ta-maiz,ˈɑptɪmaɪz,C1,5301,optimized,optimized,optimizing,não,não,make optimal; get the most out of; use best | modify to achieve maximum efficiency in storage capacity or time or cost | act as an optimist and take a sunny view of the world,optimize your resources
 orate,,,,ɔːˈɹeɪt,C2,8019,orated,orated,orating,não,não,talk pompously,
 orb,,órb,ÓRB,,C2,6236,orbed,orbed,orbing,não,não,move in an orbit,The moon orbits around the Earth
 orbit,orbitar; girar em torno de,órbat,ÓR-bat,ˈɔː.bɪt,C1,5154,orbited,orbited,orbiting,não,não,move in an orbit,The moon orbits around the Earth
@@ -6946,7 +6946,7 @@ outmode,tornar obsoleto; tirar de moda,autmôud,aut-MÔUD,,C1,5021,outmoded,outm
 outnumber,superar em número,autnâmbâr,aut-NÂM-bâr,,B1,1438,outnumbered,outnumbered,outnumbering,não,não,be larger in number,
 outpace,,áutpeis,ÁUT-peis,,C2,6463,outpaced,outpaced,outpacing,não,não,surpass in speed,Malthus believed that population increase would outpace increases in the means of subsistence
 outperform,,áutpârform,ÁUT-pâr-form,,C2,6253,outperformed,outperformed,outperforming,não,não,be or do something to a greater degree,her performance surpasses that of any other student I know
-outplay,,,,,C1,5328,outplayed,outplayed,outplaying,não,não,excel or defeat in a game,The Knicks outplayed the Lakers
+outplay,jogar melhor que; superar no jogo,,,,C1,5328,outplayed,outplayed,outplaying,não,não,excel or defeat in a game,The Knicks outplayed the Lakers
 outpoint,,,,,C2,9282,outpointed,outpointed,outpointing,não,não,sail closer to the wind than | score more points than one's opponents,
 output,,áutput,ÁUT-put,ˈaʊtpʊt,C2,9436,outputted,outputted,outputting,não,não,to create or manufacture a specific amount,the computer is outputting the data from the job I'm running
 outrage,indignar,áutreidj,ÁU-treidj,ˈaʊt.ɹeɪd͡ʒ,B2,2529,outraged,outraged,outraging,não,não,strike with disgust or revulsion | violate the sacred character of a place or language | force (someone) to have sex against their will,The scandalous behavior of this married woman shocked her friends
@@ -7005,7 +7005,7 @@ overdramatize,,,,,C2,7880,overdramatized,overdramatized,overdramatizing,não,nã
 overdraw,sacar a descoberto; entrar no cheque especial; exagerar (descrição),ôuvârdro,ÔU-vâr-dro,,C1,4266,overdrew,overdrawn,overdrawing,sim,não,draw more money from than is available | to enlarge beyond bounds or the truth,She overdrew her account
 overdress,vestir-se com exagero; agasalhar-se demais,ôuvârdres,ÔU-vâr-dres,,C1,3686,overdressed,overdressed,overdressing,não,não,dress too warmly | put on special clothes to appear particularly appealing and attractive,You should not overclothe the child — she will be too hot
 overdrive,,ôuvârdraiv,ÔU-vâr-draiv,,C2,7273,overdrove,overdriven,overdriving,sim,não,drive or work too hard | make use of too often or too extensively,Overdriving people often suffer stress
-overeat,,ôuvârit,ÔU-vâr-it,ˌoʊvɚˈit,C1,5333,overate,overeaten,overeating,sim,não,overeat or eat immodestly; make a pig of oneself,She stuffed herself at the dinner
+overeat,comer demais; empanturrar-se,ôuvârit,ÔU-vâr-it,ˌoʊvɚˈit,C1,5333,overate,overeaten,overeating,sim,não,overeat or eat immodestly; make a pig of oneself,She stuffed herself at the dinner
 overemphasise,,ôuvârémfassaiz,ÔU-vâr-ÉM-fa-saiz,,C2,9253,overemphasised,overemphasised,overemphasising,não,não,place special or excessive emphasis on,I cannot overemphasize the importance of this book
 overemphasize,,ôuvârémfassaiz,ÔU-vâr-ÉM-fa-saiz,,C2,8267,overemphasized,overemphasized,overemphasizing,não,não,place special or excessive emphasis on,I cannot overemphasize the importance of this book
 overestimate,superestimar; sobrestimar,ouvâréstameit,ou-vâr-É-sta-meit,,C1,4383,overestimated,overestimated,overestimating,não,não,make too high an estimate of | assign too high a value to,He overestimated his own powers
@@ -7085,14 +7085,14 @@ overweary,,,,ˌəʊvə(ɹ)ˈwɪəɹi,C2,10649,overwearied,overwearied,overwearyi
 overwhelm,sobrecarregar; esmagar,ouvâruélm,ou-vâr-UÉLM,ˌəʊvəˈʍɛlm,A2,718,overwhelmed,overwhelmed,overwhelming,não,não,"overcome, as with emotions or perceptual stimuli | charge someone with too many tasks | cover completely or make imperceptible",I was drowned in work
 overwinter,,ouvâruintâr,ou-vâr-UIN-târ,,C2,8816,overwintered,overwintered,overwintering,não,não,spend the winter,We wintered on the Riviera
 overwork,sobrecarregar de trabalho,ouvâruârk,ou-vâr-UÂRK,ˌəʊvəˈwɜːk,B2,2717,overworked,overworked,overworking,não,não,use too much | work excessively hard,This play has been overworked
-overwrite,,ouvârráit,ou-vâr-RÁIT,,C1,5339,overwrote,overwritten,overwriting,sim,não,write new data on top of existing data and thus erase the previously existing data,overwrite that file
+overwrite,sobrescrever; escrever de forma rebuscada demais,ouvârráit,ou-vâr-RÁIT,,C1,5339,overwrote,overwritten,overwriting,sim,não,write new data on top of existing data and thus erase the previously existing data,overwrite that file
 ovulate,ovular,,,,C1,4307,ovulated,ovulated,ovulating,não,não,produce and discharge eggs,women ovulate about once every month
 owe,"dever (dinheiro, favor)",ôu,ÔU,əʊ,A1,181,owed,owed,owing,não,não,"be obliged to pay or repay | be indebted to, in an abstract or intellectual sense | be in debt",This new theory owes much to Einstein's Relativity Theory
 own,possuir; ser dono,ôun,ÔUN,,A1,199,owned,owned,owning,não,não,have ownership or possession of,He owns three houses in Florida
 own up,confessar,ôun âp,ÔUN · ÂP,,B2,2337,owned up,owned up,owning up,não,sim,admit or acknowledge a wrongdoing or error,the writer of the anonymous letter owned up after they identified his handwriting
 oxidate,,,,,C2,9151,oxidated,oxidated,oxidating,não,não,enter into a combination with oxygen or become converted into an oxide | add oxygen to or combine with oxygen,This metal oxidizes easily
 oxidise,,áksadaiz,ÁK-sa-daiz,,C2,7802,oxidised,oxidised,oxidising,não,não,add oxygen to or combine with oxygen | enter into a combination with oxygen or become converted into an oxide,This metal oxidizes easily
-oxidize,,áksadaiz,ÁK-sa-daiz,ˈɒksɪdaɪz,C1,5336,oxidized,oxidized,oxidizing,não,não,enter into a combination with oxygen or become converted into an oxide | add oxygen to or combine with oxygen,This metal oxidizes easily
+oxidize,oxidar; enferrujar,áksadaiz,ÁK-sa-daiz,ˈɒksɪdaɪz,C1,5336,oxidized,oxidized,oxidizing,não,não,enter into a combination with oxygen or become converted into an oxide | add oxygen to or combine with oxygen,This metal oxidizes easily
 oxygenate,oxigenar,áksadjaneit,ÁK-sa-dja-neit,,C1,5039,oxygenated,oxygenated,oxygenating,não,não,"impregnate, combine, or supply with oxygen",oxygenate blood
 oxygenise,,,,,C2,11398,oxygenised,oxygenised,oxygenising,não,não,"change (a compound) by increasing the proportion of the electronegative part; or change (an element or ion) from a lower to a higher positive valence: remove one or more electrons from (an atom, ion, or molecule) | dehydrogenate with oxygen | impregnate, combine, or supply with oxygen",oxygenate blood
 oxygenize,,,,,C2,10149,oxygenized,oxygenized,oxygenizing,não,não,"change (a compound) by increasing the proportion of the electronegative part; or change (an element or ion) from a lower to a higher positive valence: remove one or more electrons from (an atom, ion, or molecule) | dehydrogenate with oxygen | impregnate, combine, or supply with oxygen",oxygenate blood
@@ -7518,7 +7518,7 @@ poke into,,pôuk intu,PÔUK · IN-tu,,C2,8177,poked into,poked into,poking into,
 poke out,,pôuk áut,PÔUK · ÁUT,,C2,8924,poked out,poked out,poking out,não,sim,reach outward in space,The awning extends several feet over the sidewalk
 polarise,,pôulâraiz,PÔU-lâr-aiz,,C2,6611,polarised,polarised,polarising,não,não,cause to vibrate in a definite pattern | cause to concentrate about two conflicting or contrasting positions | become polarized in a conflict or contrasting situation,polarize light waves
 polarize,polarizar,pôulâraiz,PÔU-lâr-aiz,ˈpoʊləɹaɪz,C1,4688,polarized,polarized,polarizing,não,não,cause to vibrate in a definite pattern | cause to concentrate about two conflicting or contrasting positions | become polarized in a conflict or contrasting situation,polarize light waves
-pole,,pôul,PÔUL,,C1,5298,poled,poled,poling,não,não,propel with a pole | support on poles | deoxidize molten metals by stirring them with a wooden pole,pole barges on the river
+pole,impulsionar com vara; empurrar com zinga,pôul,PÔUL,,C1,5298,poled,poled,poling,não,não,propel with a pole | support on poles | deoxidize molten metals by stirring them with a wooden pole,pole barges on the river
 poleax,,,,,C2,8838,poleaxed,poleaxed,poleaxing,não,não,fell with or as if with a poleax,
 poleaxe,,,,,C2,8760,poleaxed,poleaxed,poleaxing,não,não,fell with or as if with a poleax,
 polemicise,,,,,C2,11420,polemicised,polemicised,polemicising,não,não,engage in a controversy,The two historians polemicized for years
@@ -7918,7 +7918,7 @@ put together,montar; juntar,put taguédâr,PUT · ta-GUÉ-dâr,,B2,2571,put toge
 put under,"anestesiar, sedar; submeter a (controle, pressão)",put ândâr,PUT · ÂN-dâr,,C1,3204,put under,put under,putting under,sim,sim,administer an anesthetic drug to,The patient must be anesthetized before the operation
 put up,hospedar; montar; erguer,put âp,PUT · ÂP,,A2,423,put up,put up,putting up,sim,sim,"place so as to be noticed | mount or put up | construct, build, or erect",post a sign
 putrefy,,,,ˈpjutɹəfaɪ,C2,6241,putrefied,putrefied,putrefying,não,não,become putrid; decay with an offensive smell,organic matter putrefies
-putt,,pât,PÂT,,C1,5300,putted,putted,putting,não,não,"strike (a golf ball) lightly, with a putter | hit a putt",he putted the ball several feet past the hole
+putt,dar uma tacada curta (golfe); tacar em direção ao buraco,pât,PÂT,,C1,5300,putted,putted,putting,não,não,"strike (a golf ball) lightly, with a putter | hit a putt",he putted the ball several feet past the hole
 putter,,pâtâr,PÂ-târ,ˈpʌtə(ɹ),C2,5754,puttered,puttered,puttering,não,não,"work lightly | do random, unplanned work or activities or spend time idly | move around aimlessly",The old lady is pottering around in the garden
 putter around,,pâtâr âráund,PÂ-târ · âr-ÁUND,,C2,10407,puttered around,puttered around,puttering around,não,sim,move around aimlessly,
 putty,,pâti,PÂ-ti,ˈpʌti,C2,6265,puttied,puttied,puttying,não,não,apply putty in order to fix or fill,putty the window sash
@@ -7984,7 +7984,7 @@ racket,fazer barulho; farrear; levar vida agitada,rékit,RÉ-kit,,C1,4325,racket
 racketeer,,rékitir,ré-ki-TIR,,C1,5419,racketeered,racketeered,racketeering,não,não,carry on illegal business activities involving crime,
 raddle,,,,,C2,9480,raddled,raddled,raddling,não,não,"twist or braid together, interlace | mark or paint with raddle",
 radiate,"irradiar, emitir (luz, calor); transmitir (alegria, confiança); espalhar-se a partir de um centro",rêidiat,RÊI-di-at,,C1,3298,radiated,radiated,radiating,não,não,send out rays or waves | send out real or metaphoric rays; the children radiated joyous energy | extend or spread outward from a center or focus or inward towards a center,The sun radiates heat
-radicalize,,rédikalaiz,RÉ-di-ka-laiz,,C1,5325,radicalized,radicalized,radicalizing,não,não,make more radical in social or political outlook,Her work in the developing world radicalized her
+radicalize,radicalizar; tornar extremista,rédikalaiz,RÉ-di-ka-laiz,,C1,5325,radicalized,radicalized,radicalizing,não,não,make more radical in social or political outlook,Her work in the developing world radicalized her
 radio,transmitir por rádio; comunicar-se por rádio,rêidiou,RÊI-di-ou,ˈɹeɪdiˌəʊ,C1,3065,radioed,radioed,radioing,não,não,transmit messages via radio waves,he radioed for help
 radiolocate,,,,,C2,10252,radiolocated,radiolocated,radiolocating,não,não,locate by means of radar,The pilot managed to radiolocate the lost aircraft
 raffle,,réfal,RÉ-fal,,C2,5698,raffled,raffled,raffling,não,não,dispose of in a lottery,We raffled off a trip to the Bahamas
@@ -8127,7 +8127,7 @@ reassign,reatribuir,riassáin,ri-a-SÁIN,,B2,2320,reassigned,reassigned,reassign
 reassure,tranquilizar,riachur,ri-a-CHUR,ɹiəˈʃʊə(ɹ),B1,1241,reassured,reassured,reassuring,não,não,give reassurance to; give or restore confidence in; cause to feel sure or certain,I reassured him that we were safe
 reattribute,,,,,C2,11449,reattributed,reattributed,reattributing,não,não,attribute to another source,
 reave,,rív,RÍV,,C2,8120,reaved,reaved,reaving,não,não,steal goods; take as spoils,During the earthquake people looted the stores that were deserted by their owners
-reawaken,,riauêikan,ri-a-UÊI-kan,,C1,5342,reawakened,reawakened,reawakening,não,não,awaken once again,
+reawaken,redespertar; reacender; despertar de novo,riauêikan,ri-a-UÊI-kan,,C1,5342,reawakened,reawakened,reawakening,não,não,awaken once again,
 rebate,,ríbeit,RÍ-beit,ˈɹiːbeɪt,C2,7687,rebated,rebated,rebating,não,não,give a reduction in the price during a sale | cut a rebate in (timber or stone) | join with a rebate,The store is rebating refrigerators this week
 rebel,rebelar-se,rébal,RÉ-bal,ɹɪˈbɛl,B2,2365,rebeled,rebeled,rebeling,não,não,take part in a rebellion; renounce a former allegiance | break with established customs,
 rebind,reencadernar,,,ˈɹibaɪnd,B2,2473,rebound,rebound,rebinding,sim,não,provide with a new binding,The tattered old book is valuable and we need to rebind it
@@ -8253,7 +8253,7 @@ reforest,,rifórast,ri-FÓ-rast,,C2,9331,reforested,reforested,reforesting,não,
 reforge,,,,,C2,8046,reforged,reforged,reforging,não,não,cast or model anew,She had to recast her image to please the electorate in her home state
 reform,reformar,rafórm,ra-FÓRM,ˌɹiːˈfɔɹm,B1,1550,reformed,reformed,reforming,não,não,"make changes for improvement in order to remove abuse and injustices | bring, lead, or force to abandon a wrong or evil course of life, conduct, and adopt a right one | produce by cracking",reform a political system
 reformulate,,rifórmialeit,ri-FÓR-mia-leit,,C2,7715,reformulated,reformulated,reformulating,não,não,"formulate or develop again, of an improved theory or hypothesis",
-refract,,,,,C1,5318,refracted,refracted,refracting,não,não,subject to refraction | determine the refracting power of (a lens),refract a light beam
+refract,refratar; desviar (a luz),,,,C1,5318,refracted,refracted,refracting,não,não,subject to refraction | determine the refracting power of (a lens),refract a light beam
 refracture,,,,,C2,10657,refractured,refractured,refracturing,não,não,break (a bone) that was previously broken but mended in an abnormal way,The surgeon had to refracture her wrist
 refrain,abster-se; evitar (refrain from doing),rifrêin,ri-FRÊIN,,C1,3503,refrained,refrained,refraining,não,não,resist doing something | choose not to consume,He refrained from hitting him back
 refresh,refrescar; atualizar,rifréch,ri-FRÉCH,ɹiˈfɹɛʃ,B1,1123,refreshed,refreshed,refreshing,não,não,refresh one's memory | make (to feel) fresh | become or make oneself fresh again,I reviewed the material before the test
@@ -8365,7 +8365,7 @@ remount,,,,ɹiːˈmaʊnt,C2,8278,remounted,remounted,remounting,não,não,"mount
 remove,remover; tirar,rimúv,ri-MÚV,ɹɪˈmuːv,A1,288,removed,removed,removing,não,não,"remove something concrete, as by lifting, pushing, or taking off, or remove something abstract | remove from a position or an office | dispose of",remove a threat
 remunerate,,rimiunârêit,ri-miu-nâr-ÊIT,ɹɪˈmjuːnəɹeɪt,C2,7968,remunerated,remunerated,remunerating,não,não,make payment to; compensate,My efforts were not remunerated
 rename,renomear,rinêim,ri-NÊIM,,C1,3026,renamed,renamed,renaming,não,não,assign a new name to | name again or anew,Many streets in the former East Germany were renamed in 1990
-rend,,,,ɹɛnd,C1,5332,rended,rended,rending,não,não,tear or be torn violently,The curtain ripped from top to bottom
+rend,rasgar; despedaçar; dilacerar (literário),,,ɹɛnd,C1,5332,rended,rended,rending,não,não,tear or be torn violently,The curtain ripped from top to bottom
 render,tornar; renderizar,réndâr,RÉN-dâr,,B1,1178,rendered,rendered,rendering,não,não,cause to become | give something useful or necessary to | give an interpretation or rendition of,The shot rendered her immobile
 render-set,,réndâr sét,RÉN-dâr · SÉT,,C2,9642,render-seted,render-seted,render-seting,não,sim,cover with two coats of plaster,render-set the walls so they'll look nice and smooth
 rendezvous,,rándivu,RÁN-di-vu,ˈɹɑndəˌvu,C2,6663,rendezvoused,rendezvoused,rendezvousing,não,não,meet at a rendezvous,
@@ -8508,7 +8508,7 @@ retake,"retomar; reconquistar; refazer (prova, cena)",rítêik,RÍ-TÊIK,,C1,393
 retaliate,retaliar,ritélieit,ri-TÉ-li-eit,ɹɪˈtæli.eɪt,B2,2471,retaliated,retaliated,retaliating,não,não,"take revenge for a perceived wrong | make a counterattack and return like for like, especially evil for evil",He wants to avenge the murder of his brother
 retard,retardar,ritárd,ri-TÁRD,ɹɪˈtɑː(ɹ)d,B1,1009,retarded,retarded,retarding,não,não,cause to move more slowly or operate at a slower rate | be delayed | slow the growth or development of,This drug will retard your heart rate
 retch,ter ânsia de vômito; engulhar,,,,C1,3079,retched,retched,retching,não,não,eject the contents of the stomach through the mouth | make an unsuccessful effort to vomit; strain to vomit,"After drinking too much, the students vomited"
-retell,,ritél,ri-TÉL,ɹiˈtɛl,C1,5303,retold,retold,retelling,sim,não,"render verbally | make into fiction | to say, state, or perform again",recite a poem
+retell,recontar; contar de novo,ritél,ri-TÉL,ɹiˈtɛl,C1,5303,retold,retold,retelling,sim,não,"render verbally | make into fiction | to say, state, or perform again",recite a poem
 rethink,repensar; reconsiderar,rifink,ri-FINK,ɹiːˈθɪŋk,C1,4494,rethought,rethought,rethinking,sim,não,change one's mind,He rethought his decision to take a vacation
 retick,,,,,C2,11467,reticked,reticked,reticking,não,não,sew,tick a mattress
 reticulate,,,,,C2,8189,reticulated,reticulated,reticulating,não,não,"form a net or a network | distribute by a network, as of water or electricity | divide so as to form a network",
@@ -8876,7 +8876,7 @@ schmooze,,chmúz,CHMÚZ,ʃmuːz,C2,6808,schmoozed,schmoozed,schmoozing,não,não
 schnorr,,chnór,CHNÓR,,C2,9031,schnorred,schnorred,schnorring,não,não,obtain or seek to obtain by cadging or wheedling,he is always shnorring cigarettes from his friends
 school,ensinar; educar; treinar; nadar em cardume,skúl,SKÚL,,C1,5295,schooled,schooled,schooling,não,não,educate in or as if in a school | teach or refine to be discriminative in taste or judgment | swim in or form a large group of fish,The children are schooled at great cost to their parents in private institutions
 schuss,,,,ʃʊs,C2,8900,schussed,schussed,schussing,não,não,ski downhill,
-scintillate,,,,ˈsɪntɪleɪt,C1,5306,scintillated,scintillated,scintillating,não,não,give off | reflect brightly | emit or reflect light in a flickering manner,the substance scintillated sparks and flashes
+scintillate,cintilar; brilhar; ser brilhante (na conversa),,,ˈsɪntɪleɪt,C1,5306,scintillated,scintillated,scintillating,não,não,give off | reflect brightly | emit or reflect light in a flickering manner,the substance scintillated sparks and flashes
 scissor,cortar com tesoura,sizâr,SI-zâr,ˈsɪzə,B1,998,scissored,scissored,scissoring,não,não,cut with or as if with scissors,
 sclaff,,,,,C2,10850,sclaffed,sclaffed,sclaffing,não,não,strike (a golf ball) such that the ground is scraped first | strike (the ground) in making a sclaff,
 scoff,zombar,skóf,SKÓF,,B1,930,scoffed,scoffed,scoffing,não,não,laugh at with contempt and derision | treat with contemptuous disregard,The crowd jeered at the speaker
@@ -9919,7 +9919,7 @@ stiffen,enrijecer; endurecer; ficar tenso; reforçar,stifan,STI-fan,ˈstɪfən,C
 stifle,sufocar; reprimir,stáifal,STÁI-fal,,B2,2314,stifled,stifled,stifling,não,não,suppress in order to conceal or hide | suppress or constrain so as to lessen in intensity | impair the respiration of or obstruct the air passage of,smother a yawn
 stigmatise,,stigmataiz,STIG-ma-taiz,,C2,8483,stigmatised,stigmatised,stigmatising,não,não,to accuse or condemn or openly or formally or brand as disgraceful | mark with a stigma or stigmata,He denounced the government action
 stigmatize,,stigmataiz,STIG-ma-taiz,ˈstɪɡmətaɪz,C2,6027,stigmatized,stigmatized,stigmatizing,não,não,to accuse or condemn or openly or formally or brand as disgraceful | mark with a stigma or stigmata,He denounced the government action
-still,,stil,STIL,,C1,5343,stilled,stilled,stilling,não,não,make calm or still | cause to be quiet or not talk | lessen the intensity of or calm,quiet the dragons of worry and fear
+still,acalmar; aquietar; silenciar,stil,STIL,,C1,5343,stilled,stilled,stilling,não,não,make calm or still | cause to be quiet or not talk | lessen the intensity of or calm,quiet the dragons of worry and fear
 still-fish,pescar parado (com a embarcação ancorada),stil fich,STIL · FICH,,C1,5073,still-fished,still-fished,still-fishing,não,sim,fish with the line and bait resting still or stationary in the water,
 still-hunt,,stil rânt,STIL · RÂNT,,C2,6895,still-hunted,still-hunted,still-hunting,não,sim,hunt (quarry) by stalking and ambushing,
 stimulate,estimular,stimialeit,STI-mia-leit,ˈstɪmjʊleɪt,B1,1385,stimulated,stimulated,stimulating,não,não,"act as a stimulant | cause to do; cause to act in a specified manner | stir the feelings, emotions, or peace of",The book stimulated her imagination
@@ -9985,7 +9985,7 @@ stress,estressar; enfatizar,strés,STRÉS,stɹɛs,B1,911,stressed,stressed,stres
 stretch,esticar; alongar-se,strétch,STRÉTCH,stɹɛtʃ,B1,995,stretched,stretched,stretching,não,não,"occupy a large, elongated area | extend one's limbs or muscles, or the entire body | extend or stretch out to a greater or the full length",The park stretched beneath the train line
 stretch along,,strétch alóng,STRÉTCH · a-LÓNG,,C2,7798,stretched along,stretched along,stretching along,não,sim,"occupy a large, elongated area",The park stretched beneath the train line
 stretch forth,,strétch fórf,STRÉTCH · FÓRF,,C2,7799,stretched forth,stretched forth,stretching forth,não,sim,thrust or extend out,He held out his hand
-stretch out,,strétch áut,STRÉTCH · ÁUT,,C1,5344,stretched out,stretched out,stretching out,não,sim,extend or stretch out to a greater or the full length | lie down comfortably | thrust or extend out,Unfold the newspaper
+stretch out,esticar-se; estender; prolongar,strétch áut,STRÉTCH · ÁUT,,C1,5344,stretched out,stretched out,stretching out,não,sim,extend or stretch out to a greater or the full length | lie down comfortably | thrust or extend out,Unfold the newspaper
 strew,"espalhar, espargir; juncar, cobrir (de coisas espalhadas)",strú,STRÚ,stɹuː,C1,3207,strewed,strewn,strewing,sim,não,spread by scattering (‘straw’ is archaic) | cover; be dispersed over,strew toys all over the carpet
 striate,,,,,C2,8400,striated,striated,striating,não,não,mark with striae or striations,
 strickle,,,,ˈstrɪkl̩,C2,10284,strickled,strickled,strickling,não,não,level off with a strickle in a measuring container | smooth with a strickle,strickle sand
@@ -10032,11 +10032,11 @@ stumble,tropeçar,stâmbal,STÂM-bal,ˈstʌmbəl,B1,1195,stumbled,stumbled,stumb
 stump,deixar perplexo,stâmp,STÂMP,stʌmp,B2,2962,stumped,stumped,stumping,não,não,cause to be perplexed or confounded | walk heavily | travel through a district and make political speeches,This problem stumped her
 stun,atordoar; deixar pasmo,stân,STÂN,stʌn,A2,752,stunned,stunned,stunning,não,não,make senseless or dizzy by or as if by a blow | hit something or somebody as if with a sandbag | overcome as with astonishment or disbelief,stun fish
 stunt,atrofiar,stânt,STÂNT,,B2,2010,stunted,stunted,stunting,não,não,check the growth or development of | perform a stunt or stunts | to look good,You will stunt your growth by building all these muscles
-stupefy,,,,ˈst(j)upəˌfaɪ,C1,5320,stupefied,stupefied,stupefying,não,não,make dull or stupid or muddle with drunkenness or infatuation | be a mystery or bewildering to | make senseless or dizzy by or as if by a blow,This beats me!
+stupefy,estupefazer; entorpecer; deixar atônito,,,ˈst(j)upəˌfaɪ,C1,5320,stupefied,stupefied,stupefying,não,não,make dull or stupid or muddle with drunkenness or infatuation | be a mystery or bewildering to | make senseless or dizzy by or as if by a blow,This beats me!
 stutter,gaguejar,stâtâr,STÂ-târ,ˈstʌɾɚ,B2,2813,stuttered,stuttered,stuttering,não,não,speak haltingly,The speaker faltered when he saw his opponent enter the room
 style,"estilizar, dar estilo a; pentear, arrumar (cabelo); denominar, intitular",stáil,STÁIL,staɪl,C1,3238,styled,styled,styling,não,não,designate by an identifying term | make consistent with a certain fashion or style | make consistent with certain rules of style,They styled their nation ‘The Confederate States’
 stylise,,stáilaiz,STÁI-laiz,,C2,7214,stylised,stylised,stylising,não,não,represent according to a conventional style,a stylized female head
-stylize,,stáilaiz,STÁI-laiz,ˈstaɪlaɪz,C1,5327,stylized,stylized,stylizing,não,não,represent according to a conventional style,a stylized female head
+stylize,estilizar,stáilaiz,STÁI-laiz,ˈstaɪlaɪz,C1,5327,stylized,stylized,stylizing,não,não,represent according to a conventional style,a stylized female head
 stymie,,stáimi,STÁI-mi,ˈstaɪmi,C2,6823,stymied,stymied,stymying,não,não,hinder or prevent the progress or accomplishment of,His brother blocked him at every turn
 stymy,,,,,C2,6848,stymied,stymied,stymying,não,não,hinder or prevent the progress or accomplishment of,His brother blocked him at every turn
 sub,substituir (sub for); (esporte) fazer substituição; revisar texto (jornalismo),sâb,SÂB,,C1,3494,subbed,subbed,subbing,não,não,be a substitute,The young teacher had to substitute for the sick colleague
@@ -11054,7 +11054,7 @@ unpin,,,,,C2,8703,unpined,unpined,unpining,não,não,remove the pins from; unfas
 unplug,desligar da tomada; desconectar,anplâg,an-PLÂG,ʌnˈplʌɡ,C1,3153,unplugged,unplugged,unplugging,não,não,pull the plug of (electrical appliances) and render inoperable,unplug the hair dryer after using it
 unravel,desvendar; desfazer,anréval,an-RÉ-val,ʌnˈɹævəl,B2,2025,unraveled,unraveled,unraveling,não,não,become or cause to become undone by separating the fibers or threads of | disentangle | become undone,unravel the thread
 unreel,,,,,C2,9684,unreeled,unreeled,unreeling,não,não,unwind from or as if from a reel,unreel the tape
-unroll,,anrôul,an-RÔUL,,C1,5314,unrolled,unrolled,unrolling,não,não,"reverse the winding or twisting of | unroll, unfold, or spread out or be unrolled, unfolded, or spread out from a furled state",unwind a ball of yarn
+unroll,desenrolar; estender,anrôul,an-RÔUL,,C1,5314,unrolled,unrolled,unrolling,não,não,"reverse the winding or twisting of | unroll, unfold, or spread out or be unrolled, unfolded, or spread out from a furled state",unwind a ball of yarn
 unsaddle,,,,,C2,7540,unsaddled,unsaddled,unsaddling,não,não,remove the saddle from,They unsaddled their mounts
 unsanctify,,,,,C2,8225,unsanctified,unsanctified,unsanctifying,não,não,remove the sanctification from or make unsanctified,
 unsay,desdizer; retirar (o que se disse),,,,C1,3242,unsaid,unsaid,unsaying,sim,não,take back what one has said,He swallowed his words
@@ -11136,7 +11136,7 @@ validate,validar,véladeit,VÉ-la-deit,ˈvæl.ɪ.deɪt,B2,2648,validated,validat
 valuate,,,,,C2,9076,valuated,valuated,valuating,não,não,"evaluate or estimate the nature, quality, ability, extent, or significance of",I will have the family jewels appraised by a professional
 value,valorizar,véliu,VÉL-iu,ˈvæljuː,B1,1180,valued,valued,valuing,não,não,fix or determine the value of; assign a value to | hold dear | regard highly; think much of,value the jewelry and art work in the estate
 vamoose,dar no pé; ir embora depressa (gíria),,,,C1,4808,vamoosed,vamoosed,vamoosing,não,não,leave suddenly,She persuaded him to decamp
-vamp,,vémp,VÉMP,,C1,5334,vamped,vamped,vamping,não,não,piece (something old) with a new part | act seductively with (someone) | provide (a shoe) with a new vamp,vamp up an old speech
+vamp,improvisar (música); remendar; seduzir (gíria),vémp,VÉMP,,C1,5334,vamped,vamped,vamping,não,não,piece (something old) with a new part | act seductively with (someone) | provide (a shoe) with a new vamp,vamp up an old speech
 vamp up,,vémp âp,VÉMP · ÂP,,C2,9844,vamped up,vamped up,vamping up,não,sim,piece (something old) with a new part | concoct something artificial or untrue,vamp up an old speech
 vandalise,,véndalaiz,VÉN-da-laiz,,C1,5476,vandalised,vandalised,vandalising,não,não,"destroy wantonly, as through acts of vandalism",vandalize the park
 vandalize,"vandalizar, depredar",véndalaiz,VÉN-da-laiz,,C1,3155,vandalized,vandalized,vandalizing,não,não,"destroy wantonly, as through acts of vandalism",vandalize the park
@@ -11249,11 +11249,11 @@ waddle,,uádal,UÁ-dal,ˈwɒd.əl,C2,6275,waddled,waddled,waddling,não,não,"wa
 wade,atravessar (água) a pé,uêid,UÊID,,A2,769,waded,waded,wading,não,não,walk (through relatively shallow water),Can we wade across the river to the other side?
 waffle,enrolar (falar sem dizer nada); ficar em cima do muro; hesitar,uáfal,UÁ-fal,,C1,4101,waffled,waffled,waffling,não,não,pause or hold back in uncertainty or unwillingness,Authorities hesitate to quote exact figures
 waft,"flutuar no ar; espalhar-se suavemente (cheiro, som)",uáft,UÁFT,wɑft,C1,5087,wafted,wafted,wafting,não,não,"be driven or carried along, as by the air | blow gently",Sounds wafted into the room
-wag,,uég,UÉG,wæɡ,C1,5322,wagged,wagged,wagging,não,não,move from side to side,The happy dog wagged his tail
+wag,abanar (o rabo); sacudir; balançar (o dedo),uég,UÉG,wæɡ,C1,5322,wagged,wagged,wagging,não,não,move from side to side,The happy dog wagged his tail
 wage,travar (guerra),uêidj,UÊIDJ,,B2,2071,waged,waged,waging,não,não,"carry on (wars, battles, or campaigns)",Napoleon and Hitler waged war against all of Europe
 wager,apostar,uêidjâr,UÊI-djâr,,C1,3943,wagered,wagered,wagering,não,não,stake on the outcome of an issue | maintain with or as if with a bet,I bet $100 on that new horse
 waggle,,,,ˈwaɡəl,C2,6756,waggled,waggled,waggling,não,não,move from side to side | move unsteadily or with a weaving or rolling motion,The happy dog wagged his tail
-wai,,uái,UÁI,,C1,5321,waied,waied,waiing,não,não,to perform a traditional Thai greeting where the hands are placed together in a prayer-like position,You should not wai service people or street vendors.
+wai,fazer o wai (saudação tailandesa com as mãos unidas),uái,UÁI,,C1,5321,waied,waied,waiing,não,não,to perform a traditional Thai greeting where the hands are placed together in a prayer-like position,You should not wai service people or street vendors.
 wail,lamentar-se; uivar,uêil,UÊIL,,B1,891,wailed,wailed,wailing,não,não,emit long loud cries | cry weakly or softly,wail in self-pity
 wait,esperar; aguardar,uêit,UÊIT,weɪt,A1,55,waited,waited,waiting,não,não,stay in one place and anticipate or expect something | wait before acting | look forward to the probable occurrence of,I had to wait on line for an hour to get the tickets
 wait on,servir; atender,uêit án,UÊIT · ÁN,,B2,1716,waited on,waited on,waiting on,não,sim,"work for, or be a servant to",May I serve you?
@@ -11274,8 +11274,8 @@ walk out of,,uók áut âv,UÓK · ÁUT · ÂV,,C2,6878,walked out of,walked out
 walk over,pisar em; tratar com desprezo; vencer com facilidade,uók ôuvâr,UÓK · ÔU-vâr,,C1,3677,walked over,walked over,walking over,não,sim,beat easily,The local team walked over their old rivals for the championship
 walk through,explicar passo a passo; guiar alguém por; atravessar a pé,uók frú,UÓK · FRÚ,,C1,3678,walked through,walked through,walking through,não,sim,"perform in a perfunctory way, as for a first rehearsal",
 wall,murar; cercar com muro; wall up/off: emparedar; isolar,uól,UÓL,,C1,4122,walled,walled,walling,não,não,surround with a wall in order to fortify,
-wall in,,uól in,UÓL · IN,,C1,5307,walled in,walled in,walling in,não,sim,enclose with a wall,
-wall up,,uól âp,UÓL · ÂP,,C1,5308,walled up,walled up,walling up,não,sim,enclose with a wall,
+wall in,murar; cercar com muros; confinar,uól in,UÓL · IN,,C1,5307,walled in,walled in,walling in,não,sim,enclose with a wall,
+wall up,emparedar; fechar com parede; tapar com alvenaria,uól âp,UÓL · ÂP,,C1,5308,walled up,walled up,walling up,não,sim,enclose with a wall,
 wallop,,uálap,UÁ-lap,,C2,6179,walloped,walloped,walloping,não,não,strike hard | defeat soundly and utterly,The teacher whacked the boy
 wallow,"chafurdar; rolar na lama; afundar-se em (autopiedade, tristeza)",uálou,UÁ-lou,,C1,3685,wallowed,wallowed,wallowing,não,não,"devote oneself entirely to something; indulge in to an immoderate degree, usually with pleasure | roll around | rise up as if in waves",Wallow in luxury
 wallpaper,colocar papel de parede; revestir com papel de parede,uólpeipâr,UÓL-pei-pâr,,C1,4821,wallpapered,wallpapered,wallpapering,não,não,cover with wallpaper,
@@ -11572,7 +11572,7 @@ yelp,"ganir, latir agudo; soltar um grito agudo (de dor ou susto)",iélp,IÉLP,,
 yen,ansiar; desejar muito,ién,IÉN,,C1,4709,yenned,yenned,yenning,não,não,have a desire for something or someone who is not present,She ached for a cigarette
 yield,render; ceder,iíld,IÍLD,,B1,1593,yielded,yielded,yielding,não,não,"be the cause or source of | end resistance, as under pressure or force | give or supply",He gave me a lot of trouble
 yield up,,iíld âp,IÍLD · ÂP,,C2,9141,yielded up,yielded up,yielding up,não,sim,"surrender, as a result of pressure or force",
-yip,,iip,IIP,jɪp,C1,5296,yipped,yipped,yipping,não,não,bark in a high-pitched tone,the puppies yelped
+yip,ganir; latir agudo (cachorro pequeno),iip,IIP,jɪp,C1,5296,yipped,yipped,yipping,não,não,bark in a high-pitched tone,the puppies yelped
 yodel,,iôudal,IÔU-dal,ˈjəʊ.dəl,C2,5871,yodeled,yodeled,yodeling,não,não,sing by changing register; sing by yodeling,The Austrians were yodeling in the mountains
 yoke,,iôuk,IÔUK,,C2,6735,yoked,yoked,yoking,não,não,become joined or linked together | link with or as with a yoke | put a yoke on or join with a yoke,yoke the oxen together
 yowl,uivar; miar alto; berrar,,,,C1,5106,yowled,yowled,yowling,não,não,"cry loudly, as of animals | utter shrieks, as of cats",The coyotes were howling in the desert

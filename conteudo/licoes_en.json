@@ -5488,5 +5488,139 @@
         ]
       }
     ]
+  },
+  {
+    "id": "pedidos-educados-could-you-would-you-mind",
+    "nivel": "A2",
+    "titulo": "Pedidos educados: can you, could you, would you mind e may I",
+    "resumo": "Aprenda a pedir favores e permissão em inglês sem soar grosseiro, escolhendo entre can, could, would you mind e may I, e respondendo a pedidos de forma natural.",
+    "data": "2026-12-07",
+    "blocos": [
+      {
+        "titulo": "Can you e could you: pedindo favores",
+        "paragrafos": [
+          "Para pedir que alguém faça algo, use \"Can you...?\" ou \"Could you...?\" + verbo na forma básica. \"Can you\" é direto e informal, bom entre amigos e família. \"Could you\" é mais educado e serve para quase todas as situações: no trabalho, numa loja, com desconhecidos.",
+          "Em português dizemos \"me passa o sal?\", mas em inglês uma pergunta seca pode soar mal. Acrescentar \"please\" ajuda muito: \"Could you pass the salt, please?\". O \"please\" pode vir no fim ou logo depois do sujeito: \"Could you please close the door?\"."
+        ],
+        "exemplos": [
+          [
+            "Can you help me with this box?",
+            "Você pode me ajudar com esta caixa?"
+          ],
+          [
+            "Could you speak more slowly, please?",
+            "Você poderia falar mais devagar, por favor?"
+          ],
+          [
+            "Could you please send me the file?",
+            "Você poderia me mandar o arquivo, por favor?"
+          ],
+          [
+            "Can you turn down the music?",
+            "Você pode abaixar a música?"
+          ]
+        ]
+      },
+      {
+        "titulo": "Can I, could I e may I: pedindo permissão",
+        "paragrafos": [
+          "Quando a permissão é para você mesmo fazer algo, troque \"you\" por \"I\": \"Can I...?\", \"Could I...?\" ou \"May I...?\". \"Can I\" é o mais comum no dia a dia. \"Could I\" é mais gentil. \"May I\" é o mais formal e aparece em restaurantes, hotéis, escritórios e quando falamos com alguém mais velho ou com autoridade.",
+          "Um detalhe útil: \"May I help you?\" é a frase clássica de atendentes. E para pedir algo em uma loja ou café, \"Can I have...?\" ou \"Could I get...?\" funcionam muito melhor do que \"I want...\", que soa exigente."
+        ],
+        "exemplos": [
+          [
+            "Can I use your phone?",
+            "Posso usar seu telefone?"
+          ],
+          [
+            "Could I ask you a question?",
+            "Eu poderia te fazer uma pergunta?"
+          ],
+          [
+            "May I come in?",
+            "Posso entrar?"
+          ],
+          [
+            "Could I get a glass of water, please?",
+            "Pode me trazer um copo d'água, por favor?"
+          ]
+        ]
+      },
+      {
+        "titulo": "Would you mind: o pedido mais gentil (e a resposta que confunde)",
+        "paragrafos": [
+          "\"Would you mind...?\" significa literalmente \"você se importaria...?\" e é a forma mais delicada de pedir algo. Depois dele, o verbo vai para -ing: \"Would you mind opening the window?\". Para pedir permissão para você, use \"Would you mind if I + passado\": \"Would you mind if I sat here?\".",
+          "Atenção à resposta! Como a pergunta é \"você se importa?\", dizer \"No\" significa \"não me importo, pode fazer\". Por isso as respostas positivas são \"No, not at all\", \"No, go ahead\" ou \"Of course not\". Se você responder \"Yes\", a pessoa entende que você se incomoda."
+        ],
+        "exemplos": [
+          [
+            "Would you mind waiting a few minutes?",
+            "Você se importaria de esperar alguns minutos?"
+          ],
+          [
+            "Would you mind closing the door?",
+            "Você se importa de fechar a porta?"
+          ],
+          [
+            "Would you mind if I opened the window? — No, not at all.",
+            "Você se importa se eu abrir a janela? — Não, de jeito nenhum."
+          ],
+          [
+            "Would you mind if I left a bit earlier today? — No, go ahead.",
+            "Você se importa se eu sair um pouco mais cedo hoje? — Não, pode ir."
+          ]
+        ]
+      },
+      {
+        "titulo": "Respondendo a pedidos: sim, não e talvez",
+        "paragrafos": [
+          "Para aceitar um pedido, respostas curtas e simpáticas funcionam bem: \"Sure!\", \"Of course\", \"No problem\", \"Go ahead\" (pode ir em frente) e \"Here you are\" (quando você entrega algo).",
+          "Para recusar, os falantes de inglês costumam suavizar: começam com \"I'm sorry\" ou \"I'm afraid\" e dão um motivo. \"I'm afraid I can't\" não tem nada a ver com medo: significa \"infelizmente não posso\". Um \"No\" sozinho pode soar rude demais."
+        ],
+        "exemplos": [
+          [
+            "Can you lend me a pen? — Sure, here you are.",
+            "Pode me emprestar uma caneta? — Claro, aqui está."
+          ],
+          [
+            "Could I sit here? — Of course, go ahead.",
+            "Posso sentar aqui? — Claro, fique à vontade."
+          ],
+          [
+            "Can you help me move on Saturday? — I'm sorry, I can't. I have to work.",
+            "Você pode me ajudar na mudança no sábado? — Desculpa, não posso. Tenho que trabalhar."
+          ],
+          [
+            "Could you lend me your car? — I'm afraid I need it today.",
+            "Você poderia me emprestar seu carro? — Infelizmente vou precisar dele hoje."
+          ]
+        ]
+      },
+      {
+        "titulo": "Pratique: do direto ao educado",
+        "paragrafos": [
+          "Uma boa regra: quanto mais formal a situação ou maior o favor, mais longa e gentil fica a frase. Compare a escala: \"Help me.\" (ordem) → \"Can you help me?\" (informal) → \"Could you help me, please?\" (educado) → \"Would you mind helping me?\" (muito gentil).",
+          "Tente transformar estes pedidos diretos em frases educadas: \"Give me the menu\", \"Open the window\", \"I want to pay\". Possíveis respostas: \"Could I have the menu, please?\", \"Would you mind opening the window?\" e \"Could I have the check, please?\"."
+        ],
+        "exemplos": [
+          [
+            "Could I have the menu, please?",
+            "Pode me trazer o cardápio, por favor?"
+          ],
+          [
+            "Would you mind repeating that?",
+            "Você se importaria de repetir isso?"
+          ],
+          [
+            "Could you tell me where the station is?",
+            "Você poderia me dizer onde fica a estação?"
+          ],
+          [
+            "Can I pay by card?",
+            "Posso pagar com cartão?"
+          ]
+        ]
+      }
+    ]
   }
 ]
